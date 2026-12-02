@@ -396,16 +396,16 @@
   },
   "nitro-racer": {
     "tagline": "Rumo ao próximo horizonte.",
-    "description": "O primeiro jogo de corrida da SouMoster Games: 12 campeonatos em 48 circuitos, corridas contra o relógio no trânsito do Rush Hour e a garagem dos seus sonhos. No teste fechado do Google Play.",
-    "longDescription": "Nitro Racer é o primeiro jogo de corrida da SouMoster Games, desenvolvido em Kotlin com libGDX e agora no teste fechado do Google Play. Encontre seu ritmo em um jogo de corrida arcade de ultrapassagens apertadas, arrancadas de nitro e uma garagem que cresce com você. Dispute 12 campeonatos e 48 circuitos por campos, estradas litorâneas, passagens alpinas, noites urbanas de neon, cânions do deserto, floresta tropical, paisagens geladas, terras vulcânicas, estradas de outono, planaltos enevoados, ilhas tropicais e um porto espacial sob a lua, cada um com seus marcos e iluminação própria, contra cinco rivais de IA. No Rush Hour, desvie de hatches, táxis, vans e motos em seis circuitos, passe pelos pontos de controle para ganhar tempo e encadeie ultrapassagens apertadas com multiplicadores de até x5. Cada corrida concluída rende XP de piloto, cada um dos 10 carros tem sua própria maestria e o Racing Journey reúne uma Weekly Cup de três corridas e um álbum Explorer de fichas escondidas em cada circuito. Melhore motor, turbo, pneus e nitro, personalize pinturas, adesivos, efeitos de turbo, neon e placas, e persiga sua melhor volta contra seu fantasma no contrarrelógio. Uma prática guiada ensina cada controle. Pilote inclinando o celular ou com controles na tela, e corra offline sem conta.",
+    "description": "O primeiro jogo de corrida da SouMoster Games: 12 campeonatos em 48 circuitos, corridas contra o relógio no trânsito do Rush Hour e a garagem dos seus sonhos. Já disponível no Google Play.",
+    "longDescription": "Nitro Racer é o primeiro jogo de corrida da SouMoster Games, desenvolvido em Kotlin com libGDX e já disponível no Google Play. Encontre seu ritmo em um jogo de corrida arcade de ultrapassagens apertadas, arrancadas de nitro e uma garagem que cresce com você. Dispute 12 campeonatos e 48 circuitos por campos, estradas litorâneas, passagens alpinas, noites urbanas de neon, cânions do deserto, floresta tropical, paisagens geladas, terras vulcânicas, estradas de outono, planaltos enevoados, ilhas tropicais e um porto espacial sob a lua, cada um com seus marcos e iluminação própria, contra cinco rivais de IA. No Rush Hour, desvie de hatches, táxis, vans e motos em seis circuitos, passe pelos pontos de controle para ganhar tempo e encadeie ultrapassagens apertadas com multiplicadores de até x5. Cada corrida concluída rende XP de piloto, cada um dos 10 carros tem sua própria maestria e o Racing Journey reúne uma Weekly Cup de três corridas e um álbum Explorer de fichas escondidas em cada circuito. Melhore motor, turbo, pneus e nitro, personalize pinturas, adesivos, efeitos de turbo, neon e placas, e persiga sua melhor volta contra seu fantasma no contrarrelógio. Uma prática guiada ensina cada controle. Pilote inclinando o celular ou com controles na tela, e corra offline sem conta. Entre os campeonatos, há desafios diários.",
     "features": [
-      "No teste fechado do Google Play: entre no grupo do Google de testadores, participe e instale",
+      "Já disponível no Google Play: grátis, com pacotes de ouro opcionais",
       "12 campeonatos e 48 circuitos: campos, litoral, passagens alpinas, noites urbanas de neon, deserto, floresta tropical, Ártico, vulcões, estradas de outono, planaltos enevoados, ilhas tropicais e porto espacial sob a lua",
       "Marcos e iluminação regional em cada circuito, com circuitos espelhados no contrarrelógio",
       "Rush Hour: desvie do trânsito em seis circuitos no Fácil, Normal ou Expert, com pontos de controle e multiplicadores de ultrapassagem de até x5",
       "Dispute com cinco rivais de IA: garrafas de nitro, trilhas de ouro, impulsores, atalhos e combos de ultrapassagem",
       "XP e níveis de piloto a cada corrida concluída, além de recompensas de maestria para cada carro",
-      "Racing Journey: uma Weekly Cup de três corridas que muda toda semana, com uma moldura de retrato exclusiva",
+      "Desafios diários entre os campeonatos e, no Racing Journey, uma Weekly Cup de três corridas que muda toda semana, com uma moldura de retrato exclusiva",
       "Álbum Explorer: encontre três fichas escondidas em cada circuito para desbloquear placas temáticas",
       "10 carros com melhorias de motor, turbo, pneus e nitro",
       "Personalize pinturas, adesivos, efeitos de turbo, neon e placas, com prévia antes da compra",
@@ -426,13 +426,11 @@
       "Termine entre os três primeiros para desbloquear o próximo campeonato",
       "Gaste seu ouro na garagem em melhorias e novos visuais"
     ],
-    "knownIssues": [
-      "Teste fechado do Google Play: entre no grupo do Google de testadores com a conta Google do seu celular antes de instalar"
-    ],
+    "knownIssues": [],
     "faq": [
       {
-        "question": "Como jogo Nitro Racer agora?",
-        "answer": "Nitro Racer está no teste fechado do Google Play. Entre no nosso grupo do Google de testadores com a conta Google do seu celular Android, depois participe pela página da Play e instale Nitro Racer pelo Google Play."
+        "question": "Onde posso baixar o Nitro Racer?",
+        "answer": "O Nitro Racer já está disponível no Google Play. Toque em Baixar nesta página ou pesquise \"Nitro Racer\" na Play Store."
       },
       {
         "question": "Ele é diferente dos outros jogos da SouMoster Games?",
@@ -452,6 +450,11 @@
       }
     ],
     "versionHistory": {
+      "0.5.4 (build 28)": [
+        "Lançamento mundial no Google Play",
+        "Desafios diários entre os campeonatos",
+        "Uma introdução guiada à direção, à nitro e às fichas Explorer antes de criar seu piloto"
+      ],
       "0.5.4": [
         "Novos marcos nos 48 circuitos e no Practice Drive",
         "Curvas mais claras, iluminação de acordo com cada região e um breve clarão quando o turbo entra",

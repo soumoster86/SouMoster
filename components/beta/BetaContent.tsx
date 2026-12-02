@@ -50,16 +50,6 @@ interface GameOption {
 
 const GAME_OPTIONS: GameOption[] = [
   {
-    id: "nitro-racer",
-    name: "Nitro Racer",
-    version: "v0.5.4",
-    taglineKey: "nitroRacer",
-    icon: "/images/nitro-racer/icon.png",
-    status: "active-testing",
-    recommended: true,
-  },
-
-  {
     id: "lantern-depths",
     name: "Lantern Depths",
     version: "Dev build 0.2.0",
@@ -82,6 +72,7 @@ const GAME_OPTIONS: GameOption[] = [
     taglineKey: "allUpcoming.tagline",
     icon: "/icon.svg",
     status: "active-testing",
+    recommended: true,
   },
 ];
 
@@ -113,7 +104,7 @@ function BetaForm() {
     ) {
       return [initialGameParam];
     }
-    return ["nitro-racer"];
+    return ["all-upcoming"];
   });
 
   const [formData, setFormData] = useState({
@@ -253,17 +244,6 @@ function BetaForm() {
                         <ExternalLink className="h-3 w-3" />
                       </a>
                     ),
-                    play: (chunks) => (
-                      <a
-                        href={NITRO_RACER_PLAY_STORE_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-primary inline-flex items-center gap-1 font-semibold hover:underline"
-                      >
-                        <span>{chunks}</span>
-                        <ExternalLink className="h-3 w-3" />
-                      </a>
-                    ),
                   })}
                 </span>
               </li>
@@ -275,9 +255,9 @@ function BetaForm() {
           <GooglePlayBadge
             href={NITRO_RACER_PLAY_STORE_URL}
             size="md"
-            subtext={tc("testBuildOn")}
+            subtext={tc("nowLive")}
             title="Nitro Racer"
-            ariaLabel={tc("downloadTestBuild", { name: "Nitro Racer" })}
+            ariaLabel={tc("downloadApp", { name: "Nitro Racer" })}
           />
           <GooglePlayBadge
             href={ARENA_LEGENDS_PLAY_STORE_URL}

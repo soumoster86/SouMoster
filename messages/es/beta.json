@@ -2,7 +2,7 @@
   "header": {
     "badge": "Programa de pruebas de Google Play",
     "title": "Únete a la <highlight>beta cerrada</highlight>",
-    "lead": "Nitro Racer, nuestro primer juego de carreras, está en la prueba cerrada de Google Play. Ayúdanos a ajustar su conducción, sus campeonatos y su garaje antes del lanzamiento. Arena Legends, nuestra última beta, ya está disponible en Google Play.",
+    "lead": "Nitro Racer, nuestro primer juego de carreras, ha terminado su prueba cerrada y ya está disponible en Google Play. Regístrate para probar lo que viene: Lantern Depths, un roguelite por turnos, y Space Hopper están en desarrollo.",
     "watchTrailers": "Mira los tráileres en YouTube {handle}",
     "joinGroup": "Únete al grupo de Google de testers",
     "joinGroupNote": "Únete con la cuenta de Google de tu teléfono Android, luego inscríbete en Google Play e instala. Regístrate también abajo para recibir novedades."
@@ -10,7 +10,7 @@
   "perks": {
     "earlyBuilds": {
       "title": "Versiones anticipadas exclusivas",
-      "text": "Juega las versiones de prueba cerrada de <strong>Nitro Racer</strong> y futuros juegos, como Lantern Depths, en Google Play antes de su lanzamiento público."
+      "text": "Juega a las versiones de prueba cerrada de nuestros próximos juegos, como Lantern Depths y Space Hopper, a través de Google Play antes de su lanzamiento."
     },
     "devAccess": {
       "title": "Contacto directo con el desarrollador",
@@ -64,7 +64,8 @@
     "emailRequired": "Escribe el correo de tu cuenta de Google Play.",
     "consentRequired": "Confirma que aceptas recibir invitaciones a las pruebas.",
     "success": "¡Te has registrado! Pronto invitaremos tu correo al canal de prueba cerrada de Google Play.",
-    "failed": "No se pudo enviar. Inténtalo de nuevo."
+    "failed": "No se pudo enviar. Inténtalo de nuevo.",
+    "tip": "<strong>Consejo:</strong> usa el correo de la cuenta de Google con la que inicias sesión en Play Store en tu teléfono y únete a nuestro grupo de Google de testers con esa misma cuenta. Cuando abramos la próxima prueba cerrada, los miembros del grupo podrán inscribirse e instalarla desde Google Play."
   },
   "success": {
     "badge": "Solicitud confirmada",
@@ -73,7 +74,7 @@
     "nextTitle": "¿Qué pasa ahora?",
     "step1": "Únete a nuestro grupo de Google de testers con la misma cuenta de Google: <group>groups.google.com/g/roadhopper</group>",
     "step2": "Recibirás un enlace de inscripción (o una invitación por correo). Pulsa <em>«Unirse en la web / Unirse en Android»</em> para aceptar.",
-    "step3": "Cuando te hayas unido, instala la prueba cerrada desde Google Play Store en tu dispositivo: <play>Nitro Racer en Google Play</play>",
+    "step3": "Cuando abramos la próxima prueba cerrada, te enviaremos un correo. Inscríbete desde el enlace e instala la versión de prueba desde Google Play Store en tu dispositivo.",
     "registerAnother": "Registrar otro dispositivo"
   },
   "faq": {
@@ -93,8 +94,8 @@
       "a": "Arena Legends y Road Hopper funcionan en Android 7.0 (API 24) o posterior. Nitro Racer, Time Hopper y Bank Hopper funcionan en Android 8.0 (API 26) o posterior. Space Hopper y Lantern Depths siguen en desarrollo."
     },
     "isOpen": {
-      "q": "¿Está abierta la prueba cerrada de Nitro Racer?",
-      "a": "Sí. Nitro Racer está en la prueba cerrada de Google Play. Únete a nuestro grupo de Google de testers con la cuenta de Google de tu teléfono, luego inscríbete e instala desde la ficha de Play Store. Arena Legends terminó sus pruebas y ya está disponible en Google Play."
+      "q": "¿Hay alguna prueba cerrada abierta ahora?",
+      "a": "Ahora mismo no. Nitro Racer y Arena Legends ya terminaron sus pruebas y están disponibles en Google Play. Lantern Depths y Space Hopper están en desarrollo: regístrate y únete a nuestro grupo de Google de testers para ser de los primeros cuando abran sus pruebas cerradas."
     },
     "trailers": {
       "q": "¿Dónde puedo ver gameplay y tráileres?",

@@ -207,7 +207,7 @@ export default async function Image() {
           }}
         >
           <div style={{ width: 10, height: 10, borderRadius: 5, backgroundColor: "#6C63FF" }} />
-          <span>Nitro Racer Closed Test</span>
+          <span>Nitro Racer Out Now</span>
         </div>
       </div>
     </div>,

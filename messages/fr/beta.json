@@ -2,7 +2,7 @@
   "header": {
     "badge": "Programme de test Google Play",
     "title": "Rejoignez la <highlight>bêta fermée</highlight>",
-    "lead": "Nitro Racer, notre premier jeu de course, est en test fermé sur Google Play. Aidez-nous à régler sa conduite, ses championnats et son garage avant la sortie. Arena Legends, notre dernière bêta, est désormais disponible sur Google Play.",
+    "lead": "Nitro Racer, notre premier jeu de course, a terminé son test fermé et est désormais disponible sur Google Play. Inscrivez-vous pour tester la suite : Lantern Depths, un roguelite au tour par tour, et Space Hopper sont en développement.",
     "watchTrailers": "Voir les bandes-annonces sur YouTube {handle}",
     "joinGroup": "Rejoindre le groupe Google des testeurs",
     "joinGroupNote": "Rejoignez-le avec le compte Google de votre téléphone Android, puis inscrivez-vous sur Google Play et installez le jeu. Inscrivez-vous aussi ci-dessous pour recevoir nos nouvelles."
@@ -10,7 +10,7 @@
   "perks": {
     "earlyBuilds": {
       "title": "Versions exclusives en avant-première",
-      "text": "Jouez aux versions de test fermé de <strong>Nitro Racer</strong> et à nos futurs jeux, comme Lantern Depths, via Google Play avant leur sortie publique."
+      "text": "Jouez aux versions de test fermé de nos prochains jeux, comme Lantern Depths et Space Hopper, via Google Play avant leur sortie publique."
     },
     "devAccess": {
       "title": "Contact direct avec le développeur",
@@ -64,7 +64,8 @@
     "emailRequired": "Veuillez saisir l’adresse e-mail de votre compte Google Play.",
     "consentRequired": "Veuillez accepter de recevoir les invitations aux tests.",
     "success": "Vous êtes inscrit ! Nous inviterons bientôt votre adresse e-mail sur la piste de test fermé de Google Play.",
-    "failed": "L’envoi a échoué. Veuillez réessayer."
+    "failed": "L’envoi a échoué. Veuillez réessayer.",
+    "tip": "<strong>Astuce :</strong> utilisez l'e-mail du compte Google connecté au Play Store sur votre téléphone, et rejoignez notre groupe Google des testeurs avec ce même compte. Dès l'ouverture de notre prochain test fermé, les membres du groupe pourront s'inscrire et l'installer depuis Google Play."
   },
   "success": {
     "badge": "Candidature confirmée",
@@ -73,7 +74,7 @@
     "nextTitle": "Et maintenant ?",
     "step1": "Rejoignez notre groupe Google des testeurs avec le même compte Google : <group>groups.google.com/g/roadhopper</group>",
     "step2": "Vous recevrez un lien d’inscription (ou une invitation par e-mail). Cliquez sur <em>« Rejoindre sur le Web / Rejoindre sur Android »</em> pour accepter.",
-    "step3": "Une fois inscrit, installez la version de test depuis le Google Play Store sur votre appareil : <play>Nitro Racer sur Google Play</play>",
+    "step3": "Dès l'ouverture du prochain test fermé, nous vous enverrons un e-mail. Inscrivez-vous via le lien, puis installez la version de test depuis le Google Play Store sur votre appareil.",
     "registerAnother": "Inscrire un autre appareil"
   },
   "faq": {
@@ -93,8 +94,8 @@
       "a": "Arena Legends et Road Hopper fonctionnent sous Android 7.0 (API 24) et versions ultérieures. Nitro Racer, Time Hopper et Bank Hopper fonctionnent sous Android 8.0 (API 26) et versions ultérieures. Space Hopper et Lantern Depths sont encore en développement."
     },
     "isOpen": {
-      "q": "Le test fermé de Nitro Racer est-il ouvert ?",
-      "a": "Oui. Nitro Racer est en test fermé sur Google Play. Rejoignez notre groupe Google des testeurs avec le compte Google de votre téléphone, puis inscrivez-vous et installez le jeu depuis sa fiche Play Store. Arena Legends a terminé ses tests et est désormais disponible sur Google Play."
+      "q": "Un test fermé est-il ouvert en ce moment ?",
+      "a": "Pas pour le moment. Nitro Racer et Arena Legends ont terminé leurs tests et sont disponibles sur Google Play. Lantern Depths et Space Hopper sont en développement : inscrivez-vous et rejoignez notre groupe Google des testeurs pour être aux premières loges à l'ouverture de leurs tests fermés."
     },
     "trailers": {
       "q": "Où voir le gameplay et les bandes-annonces ?",

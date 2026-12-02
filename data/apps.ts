@@ -657,13 +657,13 @@ const appList: App[] = [
     name: "Nitro Racer",
     tagline: "Chase the next horizon.",
     description:
-      "SouMoster Games' first racing game: race 12 championships across 48 circuits, beat the clock in Rush Hour traffic and build your dream garage. Now in Google Play Closed Testing.",
+      "SouMoster Games' first racing game: race 12 championships across 48 circuits, beat the clock in Rush Hour traffic and build your dream garage. Now live on Google Play.",
     longDescription:
-      "Nitro Racer is SouMoster Games' first racing game, built in Kotlin with libGDX and now in Google Play Closed Testing. Find your racing rhythm in an arcade circuit racer built around close passes, nitro bursts and a garage that grows with you. Race 12 championships and 48 circuits through countryside, coastal roads, alpine passes, neon city nights, desert canyons, rainforest, icy landscapes, volcanic terrain, autumn roads, misty highlands, tropical islands and a moonlit spaceport, each with its own landmarks and regional lighting, against five AI rivals. In Rush Hour, weave through hatchbacks, taxis, vans and motorcycles on six circuits, cross checkpoints to add time and chain close overtakes into multipliers up to x5. Every finish earns driver XP, each of the 10 cars has its own mastery track, and Racing Journey brings together a rotating three-race Weekly Cup and an Explorer Album of hidden tokens on every circuit. Upgrade engine, turbo, tyres and nitro, personalise paints, liveries, boost effects, underglow and number plates, and chase your best lap against your ghost in Time Trial. A guided practice teaches each control. Steer with tilt or on-screen controls, and race offline with no account needed.",
+      "Nitro Racer is SouMoster Games' first racing game, built in Kotlin with libGDX and now live on Google Play. Find your racing rhythm in an arcade circuit racer built around close passes, nitro bursts and a garage that grows with you. Race 12 championships and 48 circuits through countryside, coastal roads, alpine passes, neon city nights, desert canyons, rainforest, icy landscapes, volcanic terrain, autumn roads, misty highlands, tropical islands and a moonlit spaceport, each with its own landmarks and regional lighting, against five AI rivals. In Rush Hour, weave through hatchbacks, taxis, vans and motorcycles on six circuits, cross checkpoints to add time and chain close overtakes into multipliers up to x5. Every finish earns driver XP, each of the 10 cars has its own mastery track, and Racing Journey brings together a rotating three-race Weekly Cup and an Explorer Album of hidden tokens on every circuit, with Daily Challenges between championship races. Upgrade engine, turbo, tyres and nitro, personalise paints, liveries, boost effects, underglow and number plates, and chase your best lap against your ghost in Time Trial. A guided practice teaches each control. Steer with tilt or on-screen controls, and race offline with no account needed.",
     genre: "Racing",
     category: "Racing",
     version: "0.5.4",
-    status: "closed-testing",
+    status: "live",
     playStoreUrl: NITRO_RACER_PLAY_STORE_URL,
     youtubeUrl: "https://www.youtube.com/@SouMosterGames",
     icon: "/images/nitro-racer/icon.png",
@@ -684,13 +684,13 @@ const appList: App[] = [
       "/images/nitro-racer/screen-customise-your-car.webp",
     ],
     features: [
-      "Now in Google Play Closed Testing: join the tester Google Group, then opt in and install",
+      "Now live on Google Play: free to play, with optional gold packs",
       "12 championships and 48 circuits: countryside, coast, alpine passes, neon city nights, desert, rainforest, arctic, volcanic, autumn roads, misty highlands, tropical islands and a moonlit spaceport",
       "Landmarks and regional lighting on every circuit, with mirrored layouts in Time Trial",
       "Rush Hour: weave through civilian traffic on six circuits at Easy, Normal or Expert, with checkpoints and overtake multipliers up to x5",
       "Race five AI rivals: nitro cylinders, gold trails, boost pads, shortcuts and overtake combos",
       "Driver XP and levels from every finished race, plus mastery rewards for each car",
-      "Racing Journey: a rotating three-race Weekly Cup with an exclusive portrait frame",
+      "Daily Challenges between championship races, plus a rotating three-race Weekly Cup in Racing Journey with an exclusive portrait frame",
       "Explorer Album: find three hidden tokens on every circuit to unlock themed number plates",
       "10 cars with engine, turbo, tyre and nitro upgrades",
       "Customise paints, liveries, boost effects, underglow and number plates, with previews before you buy",
@@ -712,6 +712,15 @@ const appList: App[] = [
       "Spend gold in the Garage on upgrades and new looks",
     ],
     versionHistory: [
+      {
+        version: "0.5.4 (build 28)",
+        date: "2026-11-27",
+        changes: [
+          "Worldwide launch on Google Play",
+          "Daily Challenges between championship races",
+          "A guided introduction to driving, nitro and Explorer tokens before driver setup",
+        ],
+      },
       {
         version: "0.5.4",
         date: "2026-11-21",
@@ -767,14 +776,12 @@ const appList: App[] = [
         ],
       },
     ],
-    knownIssues: [
-      "Google Play Closed Testing: join the tester Google Group with the Google account on your phone before installing",
-    ],
+    knownIssues: [],
     faq: [
       {
-        question: "How do I play Nitro Racer right now?",
+        question: "Where can I download Nitro Racer?",
         answer:
-          "Nitro Racer is in Google Play Closed Testing. Join our tester Google Group with the Google account on your Android phone, then opt in from the Play listing and install Nitro Racer from Google Play.",
+          "Nitro Racer is live on Google Play. Tap Download on this page or search 'Nitro Racer' in the Play Store.",
       },
       {
         question: "Is it different from SouMoster Games' other games?",
