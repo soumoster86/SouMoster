@@ -171,7 +171,7 @@ export default async function Image() {
           }}
         >
           <div style={{ width: 10, height: 10, borderRadius: 5, backgroundColor: "#22C55E" }} />
-          <span>4 Games Live on Google Play</span>
+          <span>5 Games Live on Google Play</span>
         </div>
 
         <div
