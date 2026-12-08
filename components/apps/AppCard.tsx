@@ -1,6 +1,6 @@
 "use client";
 
-import { Bell, ExternalLink, Users } from "lucide-react";
+import { Bell, ExternalLink, Users, Youtube } from "lucide-react";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
 import { Button } from "@/components/ui/Button";
@@ -12,8 +12,10 @@ import {
   isInDevelopment,
   isInviteOnly,
   isLaunching,
+  isSuspended,
   isUpcoming,
 } from "@/data/apps";
+import { YOUTUBE_URL } from "@/lib/constants";
 import { Link } from "@/i18n/navigation";
 import type { App } from "@/types";
 
@@ -67,6 +69,8 @@ export function AppCard({ app }: AppCardProps) {
             <Badge variant="secondary">{t("status.inDevelopment")}</Badge>
           ) : app.status === "coming-soon" ? (
             <Badge variant="secondary">{t("status.comingSoon")}</Badge>
+          ) : isSuspended(app) ? (
+            <Badge>{t("status.suspended")}</Badge>
           ) : (
             <Badge>{t("badge.version", { version: app.version })}</Badge>
           )}
@@ -79,7 +83,17 @@ export function AppCard({ app }: AppCardProps) {
         </div>
 
         <div className="flex gap-2">
-          {isUpcoming(app) ? (
+          {isSuspended(app) ? (
+            <Button
+              href={app.youtubeUrl ?? YOUTUBE_URL}
+              size="sm"
+              variant="outline"
+              className="flex-1"
+            >
+              <Youtube className="h-4 w-4" />
+              {t("actions.youtube")}
+            </Button>
+          ) : isUpcoming(app) ? (
             <Button
               href={`/beta?game=${app.slug}`}
               size="sm"

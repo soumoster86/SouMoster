@@ -14,7 +14,8 @@
     "closedTesting": "Test fermé",
     "inDevelopment": "En développement",
     "comingSoon": "Bientôt",
-    "launching": "Lancement"
+    "launching": "Lancement",
+    "suspended": "Suspendu"
   },
   "ticker": {
     "label": "Programme du studio"

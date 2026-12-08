@@ -270,7 +270,7 @@
   "space-hopper": {
     "tagline": "Warp Gates 已损坏。跳跃穿越银河，将它们修复。",
     "description": "一款横跨八颗星球、点按即可跳跃的街机冒险。收集 Star Cores，躲开无人机和坍塌的地砖，修复银河的 Warp Gates。",
-    "longDescription": "Space Hopper 是 SouMoster Games 使用 Unity 6 开发的休闲街机跳跃游戏，目前正在开发中。银河的 Warp Gates 已经损坏：在八颗星球上逐道跳跃，从 Terra Prime 和月球，到 Volcanis、Gaia、小行星带、Cyber Nexus、Nebula X 和黑洞，收集 Star Cores 让它们重新运转。每个世界都有独特的玩法变化：熔岩喷口、弹跳板、无人机车流、传送带、迷雾和引力牵引。游玩 Endless Orbit、包含首领战的 Adventure Journey、Speed Run 或 Galaxy Explorer，七位英雄和五只宠物各自拥有真正的能力。进度保存在您的设备上。",
+    "longDescription": "Space Hopper 是 SouMoster Games 使用 Unity 6 开发的休闲街机跳跃游戏，目前已暂停开发。银河的 Warp Gates 已经损坏：在八颗星球上逐道跳跃，从 Terra Prime 和月球，到 Volcanis、Gaia、小行星带、Cyber Nexus、Nebula X 和黑洞，收集 Star Cores 让它们重新运转。每个世界都有独特的玩法变化：熔岩喷口、弹跳板、无人机车流、传送带、迷雾和引力牵引。游玩 Endless Orbit、包含首领战的 Adventure Journey、Speed Run 或 Galaxy Explorer，七位英雄和五只宠物各自拥有真正的能力。进度保存在您的设备上。",
     "features": [
       "四种模式：Endless Orbit、Adventure Journey、Speed Run 和 Galaxy Explorer",
       "八颗星球，各有独特危险：虚空长跳、熔岩喷口、弹跳板、无人机车流、传送带、迷雾和黑洞引力",
@@ -291,12 +291,12 @@
       "在 Adventure Journey 中通关一颗星球即可解锁下一颗"
     ],
     "knownIssues": [
-      "开发版本：尚未在 Google Play 上线"
+      "已暂停开发：游戏未在 Google Play 上线"
     ],
     "faq": [
       {
         "question": "Space Hopper 什么时候推出？",
-        "answer": "Space Hopper 正在为 Google Play 封闭测试做准备，目前还没有正式发布日期。在我们的测试版页面报名，测试开放时即可收到邀请。"
+        "answer": "Space Hopper 目前已暂停开发，因此没有测试或发布日期。如需了解项目的任何消息，请在 YouTube 关注 SouMoster Games。"
       },
       {
         "question": "它和 Road Hopper 有什么不同？",
@@ -489,8 +489,8 @@
   },
   "lantern-depths": {
     "tagline": "照亮深渊的一盏灯。",
-    "description": "一款回合制 Roguelite，灯笼里的油同时是你的生命、你的光亮和你的技能燃料。开发中。",
-    "longDescription": "Lantern Depths 是 SouMoster Games 的回合制 Roguelite，使用 Godot 开发，目前正在开发中。灯笼里的油同时是你的生命、你的光亮和你的技能燃料：每受一次伤，火光就暗一分，越虚弱，看得越少。一步一步小心地深入空洞之井。在你行动之前，一切都不会动，所以每一步都是一次抉择。用闪耀震慑怕光的敌人并照亮更远处，关上灯笼悄悄潜行，点燃木桶、引燃火焰，并在行动前看清每个敌人的下一步。每次下潜选择一件遗物，向商人购买物品，打开宝箱，并用灯笼玻璃保护你的灯油。在被水淹没的蓄水池中对抗老鼠、水蛭、灯蛾、溺亡搬运工、舱底弓手、暗影潜伏者和孢子怪，最终迎战溺亡敲钟人。每一次死亡都会充实井口营地：用余烬购买新灯芯、解锁守望者，并在档案馆中收集生物、书页和纪录。单局时间短，适合通勤，竖屏单手即可畅玩。",
+    "description": "一款回合制 Roguelite，灯笼里的油同时是你的生命、你的光亮和你的技能燃料。现已进入 Google Play 封闭测试。",
+    "longDescription": "Lantern Depths 是 SouMoster Games 的回合制 Roguelite，使用 Godot 开发，现已进入 Google Play 封闭测试。灯笼里的油同时是你的生命、你的光亮和你的技能燃料：每受一次伤，火光就暗一分，越虚弱，看得越少。一步一步小心地深入空洞之井。在你行动之前，一切都不会动，所以每一步都是一次抉择。用闪耀震慑怕光的敌人并照亮更远处，关上灯笼悄悄潜行，点燃木桶、引燃火焰，并在行动前看清每个敌人的下一步。每次下潜选择一件遗物，向商人购买物品，打开宝箱，并用灯笼玻璃保护你的灯油。在被水淹没的蓄水池中对抗老鼠、水蛭、灯蛾、溺亡搬运工、舱底弓手、暗影潜伏者和孢子怪，最终迎战溺亡敲钟人。每一次死亡都会充实井口营地：用余烬购买新灯芯、解锁守望者，并在档案馆中收集生物、书页和纪录。单局时间短，适合通勤，竖屏单手即可畅玩。",
     "features": [
       "SouMoster Games 的首款 Roguelite：回合制、单局简短、竖屏单手操作",
       "一种资源，三种用途：灯油是你的生命、光照范围和技能燃料",
@@ -513,13 +513,11 @@
       "找到每一层的楼梯并继续下潜",
       "火光熄灭后，在井口营地花掉余烬，再试一次"
     ],
-    "knownIssues": [
-      "开发版：尚未在 Google Play 上线"
-    ],
+    "knownIssues": [],
     "faq": [
       {
         "question": "Lantern Depths 什么时候推出？",
-        "answer": "Lantern Depths 正在开发中，尚无发布日期。在我们的测试版页面报名，测试开放时第一时间获得通知。"
+        "answer": "Lantern Depths 现已进入 Google Play 封闭测试。用你的 Play 账号加入测试者 Google 群组，在 Google Play 上选择加入并安装。目前还没有正式发布日期。"
       },
       {
         "question": "这是什么类型的游戏？",
@@ -535,10 +533,66 @@
       }
     ],
     "versionHistory": {
+      "0.5.2": [
+        "Google Play 封闭测试版本",
+        "可保存一次下潜，稍后继续"
+      ],
       "0.2.0": [
         "开发版：手绘井口营地、彩绘生物和铁制灯笼界面",
         "引导式首次下潜、图解教程和全屏启动画面",
         "快速模式、左手界面、减少闪烁、文字大小和触感反馈设置"
+      ]
+    }
+  },
+  "spin-masters": {
+    "tagline": "读懂旋转，称霸球台。",
+    "description": "一款横屏乒乓球游戏，用滑动操作打出上旋、下旋和侧旋。开发中。",
+    "longDescription": "Spin Masters 是 SouMoster Games 使用 Kotlin 原生开发的乒乓球游戏，目前正在开发中。点按即可发球，然后在球来到你这一侧时滑动并松开：向上滑打上旋，向下滑打下旋，滑动时弯曲手势即可加上侧旋。在第一节引导课中学会基础，再在 12 节课的 Spin Academy 中掌握触球、落点、深度、挡球和判断旋转。在 Club Beginnings、City Circuit、Coastal Invitational 和 Masters Finals 四个场馆中与八位对手进行快速比赛，提供三种难度以及街机或标准计分。Career Tour 共有四个章节的 24 项赛事，每章包含对手比赛、技能测试和一项杯赛；12 项挑战考验你的逆转、落点控制和耐力。赚取 Club Coins 和经验，选择你的运动员，并在 Locker 中定制你的球台。支持离线游玩。",
+    "features": [
+      "SouMoster Games 的首款体育游戏：横屏离线乒乓球",
+      "滑动操作：向上滑打上旋，向下滑打下旋，弯曲手势打侧旋",
+      "与八位风格和战术各异的对手进行快速比赛",
+      "四个场馆：Club Beginnings、City Circuit、Coastal Invitational 和 Masters Finals",
+      "Spin Academy：从第一次触球到组织得分的 12 节课",
+      "Career Tour：四个章节共 24 项赛事，可获得铜牌、银牌和金牌",
+      "12 项挑战：逆转、落点训练和耐力对拉",
+      "三种难度、街机或标准计分，以及可选的新手辅助",
+      "选择你的运动员，赚取 Club Coins 和经验，并在 Locker 中定制球台"
+    ],
+    "howToPlay": [
+      "轮到你发球时点按“发球”",
+      "在下半场滑动，并在球来到你这一侧时松开",
+      "向上滑打上旋，向下滑打下旋",
+      "在滑动中途弯曲手势即可加上侧旋",
+      "回球前先判断对手的旋转",
+      "完成 Academy 课程和 Career 赛事以解锁新场馆"
+    ],
+    "knownIssues": [
+      "开发版本：尚未在 Google Play 上线"
+    ],
+    "faq": [
+      {
+        "question": "Spin Masters 什么时候推出？",
+        "answer": "Spin Masters 正在开发中，尚无发布日期。在我们的测试版页面报名，测试开放时第一时间获得通知。"
+      },
+      {
+        "question": "如何控制击球？",
+        "answer": "在球来到你这一侧时滑动并松开。向上滑打上旋，向下滑打下旋，弯曲手势打侧旋。新手辅助会给你更长的回球时间。"
+      },
+      {
+        "question": "可以离线玩吗？",
+        "answer": "可以。Spin Masters 专为离线游玩设计，进度保存在你的设备上。"
+      },
+      {
+        "question": "支持哪些设备？",
+        "answer": "Android 8.0（API 26）及更高版本，横屏。"
+      }
+    ],
+    "versionHistory": {
+      "0.5.4": [
+        "开发版本：快速比赛、Spin Academy、Career Tour 和挑战",
+        "四个场馆中八位拥有专属比赛动画的对手",
+        "两首用于菜单和比赛的原创音乐"
       ]
     }
   }

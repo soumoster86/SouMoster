@@ -23,6 +23,7 @@ function stageIndex(status: App["status"]) {
 /** Four-step bar from development to live, captioned with the current stage. */
 function PipelineBar({ app }: { app: App }) {
   const t = useTranslations("home");
+  const suspended = app.status === "suspended";
   const current = stageIndex(app.status);
   const color = stageColors[app.status ?? "live"];
   return (
@@ -40,7 +41,9 @@ function PipelineBar({ app }: { app: App }) {
       </ol>
       <p className="mt-2 flex items-center justify-between text-xs" aria-hidden="true">
         <span className="text-text font-semibold">
-          {t(`stages.${stageKeys[pipeline[current]]}`)}
+          {suspended
+            ? t("stages.suspended")
+            : t(`stages.${stageKeys[pipeline[current]]}`)}
         </span>
         <span className="text-muted">
           {current + 1} / {pipeline.length}

@@ -270,7 +270,7 @@
   "space-hopper": {
     "tagline": "Las Warp Gates están dañadas. Salta por la galaxia para repararlas.",
     "description": "Una aventura arcade por ocho planetas en la que tocas para saltar. Recoge Star Cores, esquiva drones y baldosas que se derrumban, y repara las Warp Gates de la galaxia.",
-    "longDescription": "Space Hopper es un arcade casual de SouMoster Games, creado con Unity 6 y ahora en desarrollo. Las Warp Gates de la galaxia están dañadas: salta de carril en carril por ocho planetas, desde Terra Prime y la Luna hasta Volcanis, Gaia, el cinturón de asteroides, Cyber Nexus, Nebula X y el Agujero negro, recogiendo Star Cores para volver a activarlas. Cada mundo tiene su propio giro: chimeneas de lava, plataformas de salto, tráfico de drones, cintas transportadoras, niebla y tirones gravitatorios. Juega en Endless Orbit, Adventure Journey con jefes, Speed Run o Galaxy Explorer, con siete héroes y cinco mascotas que aportan habilidades reales. El progreso se guarda en tu dispositivo.",
+    "longDescription": "Space Hopper es un arcade casual de SouMoster Games, creado con Unity 6. Su desarrollo está suspendido por ahora. Las Warp Gates de la galaxia están dañadas: salta de carril en carril por ocho planetas, desde Terra Prime y la Luna hasta Volcanis, Gaia, el cinturón de asteroides, Cyber Nexus, Nebula X y el Agujero negro, recogiendo Star Cores para volver a activarlas. Cada mundo tiene su propio giro: chimeneas de lava, plataformas de salto, tráfico de drones, cintas transportadoras, niebla y tirones gravitatorios. Juega en Endless Orbit, Adventure Journey con jefes, Speed Run o Galaxy Explorer, con siete héroes y cinco mascotas que aportan habilidades reales. El progreso se guarda en tu dispositivo.",
     "features": [
       "Cuatro modos: Endless Orbit, Adventure Journey, Speed Run y Galaxy Explorer",
       "Ocho planetas con sus propios peligros: largos saltos sobre el vacío, chimeneas de lava, plataformas de salto, tráfico de drones, cintas, niebla y la atracción de un agujero negro",
@@ -291,12 +291,12 @@
       "Completa un planeta en Adventure Journey para desbloquear el siguiente"
     ],
     "knownIssues": [
-      "Versión de desarrollo: todavía no está en Google Play"
+      "El desarrollo está suspendido: el juego no está en Google Play"
     ],
     "faq": [
       {
         "question": "¿Cuándo estará disponible Space Hopper?",
-        "answer": "Space Hopper se está preparando para la prueba cerrada en Google Play. Todavía no hay fecha de lanzamiento público. Regístrate en nuestra página Beta para recibir una invitación cuando abran las pruebas."
+        "answer": "El desarrollo de Space Hopper está suspendido por ahora, así que no hay pruebas ni fecha de lanzamiento. Sigue a SouMoster Games en YouTube para cualquier novedad del proyecto."
       },
       {
         "question": "¿En qué se diferencia de Road Hopper?",
@@ -489,8 +489,8 @@
   },
   "lantern-depths": {
     "tagline": "Una luz contra las profundidades.",
-    "description": "Un roguelite por turnos donde el aceite de tu farol es tu vida, tu luz y tu energía. En desarrollo.",
-    "longDescription": "Lantern Depths es un roguelite por turnos de SouMoster Games, desarrollado con Godot y ahora en desarrollo. El aceite de tu farol es a la vez tu vida, tu luz y tu energía: cada golpe que recibes atenúa la llama, y cuanto más débil estás, menos ves. Desciende al Pozo hueco paso a paso. Nada se mueve hasta que actúas, así que cada paso es una decisión. Usa Destello para aturdir a los enemigos sensibles a la luz y ver más lejos, cierra tu farol para moverte a escondidas, quema barriles, aviva fuegos y lee el próximo movimiento de cada enemigo antes de comprometerte. Elige una reliquia en cada descenso, compra al Mercader, abre cofres y protege tu aceite con el Cristal del farol. Enfréntate a ratas, sanguijuelas, polillas, arrastradores ahogados, arqueros de sentina, acechadores y esporitas en la Cisterna inundada, hasta el Campanero ahogado. Cada muerte alimenta el Campamento del pozo, donde las ascuas compran nuevas mechas, desbloquean al Guardián y llenan el Archivo de criaturas, páginas y récords. Partidas cortas para un trayecto, jugables con un solo pulgar en vertical.",
+    "description": "Un roguelite por turnos donde el aceite de tu farol es tu vida, tu luz y tu energía. Ya en la prueba cerrada de Google Play.",
+    "longDescription": "Lantern Depths es un roguelite por turnos de SouMoster Games, desarrollado con Godot y ahora en la prueba cerrada de Google Play. El aceite de tu farol es a la vez tu vida, tu luz y tu energía: cada golpe que recibes atenúa la llama, y cuanto más débil estás, menos ves. Desciende al Pozo hueco paso a paso. Nada se mueve hasta que actúas, así que cada paso es una decisión. Usa Destello para aturdir a los enemigos sensibles a la luz y ver más lejos, cierra tu farol para moverte a escondidas, quema barriles, aviva fuegos y lee el próximo movimiento de cada enemigo antes de comprometerte. Elige una reliquia en cada descenso, compra al Mercader, abre cofres y protege tu aceite con el Cristal del farol. Enfréntate a ratas, sanguijuelas, polillas, arrastradores ahogados, arqueros de sentina, acechadores y esporitas en la Cisterna inundada, hasta el Campanero ahogado. Cada muerte alimenta el Campamento del pozo, donde las ascuas compran nuevas mechas, desbloquean al Guardián y llenan el Archivo de criaturas, páginas y récords. Partidas cortas para un trayecto, jugables con un solo pulgar en vertical.",
     "features": [
       "El primer roguelite de SouMoster Games: por turnos, partidas cortas y juego con una mano en vertical",
       "Un recurso, tres funciones: el aceite es tu vida, el radio de tu luz y la energía de tus habilidades",
@@ -513,13 +513,11 @@
       "Encuentra la escalera de cada piso y desciende",
       "Cuando la llama se apague, gasta tus ascuas en el Campamento del pozo y vuelve a intentarlo"
     ],
-    "knownIssues": [
-      "Versión de desarrollo: aún no está en Google Play"
-    ],
+    "knownIssues": [],
     "faq": [
       {
         "question": "¿Cuándo estará disponible Lantern Depths?",
-        "answer": "Lantern Depths está en desarrollo y aún no tiene fecha de lanzamiento. Inscríbete en nuestra página Beta para enterarte primero cuando abran las pruebas."
+        "answer": "Lantern Depths ya está en la prueba cerrada de Google Play. Únete al grupo de Google de testers con tu cuenta de Play, acepta la invitación en Google Play e instálalo. Aún no hay fecha de lanzamiento público."
       },
       {
         "question": "¿Qué tipo de juego es?",
@@ -535,10 +533,66 @@
       }
     ],
     "versionHistory": {
+      "0.5.2": [
+        "Versión de prueba cerrada en Google Play",
+        "Guarda un descenso y continúalo más tarde"
+      ],
       "0.2.0": [
         "Versión de desarrollo: Campamento del pozo ilustrado, criaturas pintadas y un farol de hierro en la interfaz",
         "Primer descenso guiado, tutoriales ilustrados y pantalla de inicio a pantalla completa",
         "Ajustes de modo rápido, interfaz para zurdos, parpadeo reducido, tamaño de texto y vibración"
+      ]
+    }
+  },
+  "spin-masters": {
+    "tagline": "Lee el efecto. Domina la mesa.",
+    "description": "Un juego de tenis de mesa en horizontal con controles por deslizamiento para efecto liftado, cortado y lateral. En desarrollo.",
+    "longDescription": "Spin Masters es un juego de tenis de mesa de SouMoster Games, creado de forma nativa en Kotlin y ahora en desarrollo. Saca con un toque y luego desliza y suelta cuando la pelota llegue a tu lado: desliza hacia arriba para liftado, hacia abajo para cortado y curva el gesto para darle efecto lateral. Aprende lo básico en una primera lección guiada y domina el contacto, la dirección, la profundidad, los bloqueos y la lectura del efecto en las 12 lecciones de la Spin Academy. Juega partidas rápidas contra ocho rivales en cuatro escenarios, desde Club Beginnings y City Circuit hasta Coastal Invitational y Masters Finals, con tres niveles de dificultad y puntuación Arcade o Estándar. El Career Tour tiene 24 eventos en cuatro capítulos, cada uno con partidos, pruebas de habilidad y una copa, y 12 desafíos ponen a prueba remontadas, colocación y resistencia. Gana Club Coins y XP, elige a tu atleta y personaliza tu mesa en el Locker. Se juega sin conexión.",
+    "features": [
+      "El primer juego deportivo de SouMoster Games: tenis de mesa sin conexión en horizontal",
+      "Controles por deslizamiento: arriba para liftado, abajo para cortado, curva el gesto para efecto lateral",
+      "Partida rápida contra ocho rivales, cada uno con su estilo y tácticas",
+      "Cuatro escenarios: Club Beginnings, City Circuit, Coastal Invitational y Masters Finals",
+      "Spin Academy: 12 lecciones, del primer contacto a la construcción del punto",
+      "Career Tour: 24 eventos en cuatro capítulos, con medallas de bronce, plata y oro",
+      "12 desafíos: remontadas, ejercicios de colocación y peloteos de resistencia",
+      "Tres niveles de dificultad, puntuación Arcade o Estándar y asistencia opcional para principiantes",
+      "Elige a tu atleta, gana Club Coins y XP y personaliza tu mesa en el Locker"
+    ],
+    "howToPlay": [
+      "Toca Sacar cuando te toque sacar",
+      "Desliza por la parte baja de la pista y suelta cuando la pelota llegue a tu lado",
+      "Desliza hacia arriba para liftado o hacia abajo para cortado",
+      "Curva la mitad del gesto para añadir efecto lateral",
+      "Lee el efecto de tu rival antes de devolver",
+      "Supera lecciones y eventos del Career Tour para desbloquear escenarios"
+    ],
+    "knownIssues": [
+      "Versión de desarrollo: aún no está en Google Play"
+    ],
+    "faq": [
+      {
+        "question": "¿Cuándo estará disponible Spin Masters?",
+        "answer": "Spin Masters está en desarrollo y aún no tiene fecha de lanzamiento. Inscríbete en nuestra página Beta para enterarte primero cuando abran las pruebas."
+      },
+      {
+        "question": "¿Cómo controlo mis golpes?",
+        "answer": "Desliza y suelta cuando la pelota llegue a tu lado. Hacia arriba para liftado, hacia abajo para cortado, y curva el gesto para efecto lateral. La asistencia para principiantes te da más margen para devolver la pelota."
+      },
+      {
+        "question": "¿Funciona sin conexión?",
+        "answer": "Sí. Spin Masters está pensado para jugar sin conexión, con el progreso guardado en tu dispositivo."
+      },
+      {
+        "question": "¿Qué dispositivos admitirá?",
+        "answer": "Android 8.0 (API 26) o posterior, en horizontal."
+      }
+    ],
+    "versionHistory": {
+      "0.5.4": [
+        "Versión de desarrollo: partida rápida, Spin Academy, Career Tour y desafíos",
+        "Ocho rivales con sus propias animaciones en cuatro escenarios",
+        "Dos temas musicales originales para menús y partidos"
       ]
     }
   }

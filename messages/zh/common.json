@@ -42,7 +42,8 @@
     "closedTesting": "封闭测试中",
     "inDevelopment": "开发中",
     "comingSoon": "即将推出",
-    "launching": "即将上线"
+    "launching": "即将上线",
+    "suspended": "已暂停"
   },
   "genre": {
     "Arcade": "街机",
@@ -51,7 +52,8 @@
     "Casual": "休闲",
     "Racing": "竞速",
     "All": "全部",
-    "Strategy": "策略"
+    "Strategy": "策略",
+    "Sports": "体育"
   },
   "badge": {
     "version": "v{version}",

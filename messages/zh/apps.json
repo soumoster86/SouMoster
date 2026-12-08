@@ -10,6 +10,10 @@
       "title": "{name} 正在开发中",
       "text": "目前还没有发布日期。报名即可在测试开放时第一时间获得通知，也可以在 YouTube {handle} 关注开发进展。"
     },
+    "suspended": {
+      "title": "{name} 已暂停开发",
+      "text": "这款游戏的开发目前已暂停，因此没有测试或发布日期。如有任何消息，请关注 YouTube {handle}。"
+    },
     "closedTesting": {
       "badge": "Google Play 封闭测试开放中",
       "title": "{name} 正在封闭测试",

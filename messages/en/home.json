@@ -14,7 +14,8 @@
     "closedTesting": "Closed test",
     "inDevelopment": "In development",
     "comingSoon": "Coming soon",
-    "launching": "Launching"
+    "launching": "Launching",
+    "suspended": "Suspended"
   },
   "ticker": {
     "label": "Studio slate"

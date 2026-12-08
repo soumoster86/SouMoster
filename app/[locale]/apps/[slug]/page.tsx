@@ -1,6 +1,7 @@
 import {
   AlertTriangle,
   Bell,
+  PauseCircle,
   ExternalLink,
   Rocket,
   Users,
@@ -23,6 +24,7 @@ import {
   isInDevelopment,
   isInviteOnly,
   isLaunching,
+  isSuspended,
 } from "@/data/apps";
 import { YOUTUBE_HANDLE, YOUTUBE_URL } from "@/lib/constants";
 import { formatDate } from "@/lib/utils";
@@ -141,6 +143,36 @@ export default async function AppPage({ params }: AppPageProps) {
                   <Bell className="mr-2 h-5 w-5" />
                   {tc("actions.getNotified")}
                 </Button>
+                <Button
+                  href={app.youtubeUrl ?? YOUTUBE_URL}
+                  size="lg"
+                  variant="outline"
+                  className="min-h-[50px]"
+                >
+                  <Youtube className="mr-2 h-4 w-4" />
+                  {tc("actions.youtube")}
+                </Button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {isSuspended(app) && (
+          <div className="glass border-border relative overflow-hidden rounded-3xl border p-8 shadow-xl">
+            <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+              <div className="space-y-2">
+                <span className="border-border bg-card/60 text-muted inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold">
+                  <PauseCircle className="h-3.5 w-3.5" />
+                  {tc("status.suspended")}
+                </span>
+                <h2 className="font-heading text-text text-2xl font-bold sm:text-3xl">
+                  {t("suspended.title", { name: app.name })}
+                </h2>
+                <p className="text-muted max-w-xl text-sm leading-relaxed">
+                  {t("suspended.text", { handle: YOUTUBE_HANDLE })}
+                </p>
+              </div>
+              <div className="flex shrink-0 flex-wrap items-center gap-3">
                 <Button
                   href={app.youtubeUrl ?? YOUTUBE_URL}
                   size="lg"

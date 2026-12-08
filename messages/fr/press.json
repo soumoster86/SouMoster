@@ -4,7 +4,7 @@
   "subtitle": "Tout ce qu’il faut pour écrire sur les jeux SouMoster Games ou en faire des vidéos. Tous les visuels peuvent être utilisés pour des articles, des tests et des vidéos let’s play.",
   "aboutStudio": "À propos du studio",
   "aboutP1": "{site} est un développeur indépendant de jeux Android qui crée des jeux amusants, addictifs et de qualité, aux commandes simples et à la finition soignée. La série Hopper du studio comprend <strong>Road Hopper</strong>, <strong>Bank Hopper</strong> et <strong>Time Hopper</strong>, tous disponibles sur Google Play.",
-  "aboutP2": "<strong>Arena Legends</strong>, le premier jeu d'action du studio, et <strong>Nitro Racer</strong>, son premier jeu de course, sont désormais disponibles sur Google Play. <strong>Space Hopper</strong>, un voyage de huit planètes à travers la galaxie, et <strong>Lantern Depths</strong>, un roguelite au tour par tour, sont en développement. Bandes-annonces, gameplay et vidéos de développement sur YouTube : <youtube>{handle}</youtube>.",
+  "aboutP2": "<strong>Arena Legends</strong>, le premier jeu d'action du studio, et <strong>Nitro Racer</strong>, son premier jeu de course, sont désormais disponibles sur Google Play. <strong>Lantern Depths</strong>, un roguelite au tour par tour, est en test fermé sur Google Play, et <strong>Spin Masters</strong>, un jeu de tennis de table, est en développement. <strong>Space Hopper</strong> est actuellement suspendu. Bandes-annonces, gameplay et vidéos de développement sur YouTube : <youtube>{handle}</youtube>.",
   "studioLogo": "Logo du studio",
   "logoAlt": "Logo de {site}",
   "logoSvg": "Logo (SVG)",

@@ -1,7 +1,7 @@
 {
   "home": {
     "title": "SouMoster Games — इंडी गेम स्टूडियो",
-    "description": "SouMoster Games एक स्वतंत्र Android गेम स्टूडियो है। Road Hopper, Bank Hopper, Time Hopper, Arena Legends और Nitro Racer Google Play पर मुफ़्त डाउनलोड करें। Space Hopper और Lantern Depths डेवलपमेंट में हैं। ट्रेलर YouTube @SouMosterGames पर देखें।"
+    "description": "SouMoster Games एक स्वतंत्र Android गेम स्टूडियो है। Road Hopper, Bank Hopper, Time Hopper, Arena Legends और Nitro Racer Google Play पर मुफ़्त डाउनलोड करें। Lantern Depths क्लोज़्ड टेस्टिंग में है और Spin Masters डेवलपमेंट में है। ट्रेलर YouTube @SouMosterGames पर देखें।"
   },
   "apps": {
     "title": "गेम्स",
@@ -9,11 +9,11 @@
   },
   "about": {
     "title": "हमारे बारे में",
-    "description": "SouMoster Games के बारे में जानें — स्वतंत्र Android गेम, जिनमें Road Hopper, Bank Hopper, Time Hopper, Arena Legends और Nitro Racer (उपलब्ध), Space Hopper और Lantern Depths (डेवलपमेंट में) शामिल हैं। YouTube @SouMosterGames."
+    "description": "SouMoster Games के बारे में जानें — स्वतंत्र Android गेम, जिनमें Road Hopper, Bank Hopper, Time Hopper, Arena Legends और Nitro Racer (उपलब्ध), Lantern Depths (क्लोज़्ड टेस्टिंग), Spin Masters (डेवलपमेंट में) और Space Hopper (निलंबित) शामिल हैं। YouTube @SouMosterGames."
   },
   "beta": {
     "title": "क्लोज़्ड बीटा से जुड़ें",
-    "description": "Lantern Depths जैसे आने वाले SouMoster Games टाइटल Google Play क्लोज़्ड टेस्टिंग में टेस्ट करने के लिए साइन अप करें। Nitro Racer और Arena Legends अब Google Play पर उपलब्ध हैं। ट्रेलर YouTube @SouMosterGames पर देखें।"
+    "description": "Google Play पर Lantern Depths की क्लोज़्ड टेस्टिंग से जुड़ें, और Spin Masters जैसे आने वाले SouMoster Games टाइटल टेस्ट करने के लिए साइन अप करें। Nitro Racer और Arena Legends अब Google Play पर उपलब्ध हैं। ट्रेलर YouTube @SouMosterGames पर देखें।"
   },
   "contact": {
     "title": "संपर्क",
@@ -25,7 +25,7 @@
   },
   "press": {
     "title": "प्रेस किट",
-    "description": "SouMoster Games प्रेस किट: स्टूडियो फ़ैक्ट शीट, गेम फ़ैक्ट शीट, लोगो, आइकन, बैनर, स्क्रीनशॉट और Road Hopper, Bank Hopper, Time Hopper, Arena Legends, Nitro Racer, Space Hopper तथा Lantern Depths के ट्रेलर लिंक।"
+    "description": "SouMoster Games प्रेस किट: स्टूडियो फ़ैक्ट शीट, गेम फ़ैक्ट शीट, लोगो, आइकन, बैनर, स्क्रीनशॉट और Road Hopper, Bank Hopper, Time Hopper, Arena Legends, Nitro Racer, Space Hopper, Lantern Depths तथा Spin Masters के ट्रेलर लिंक।"
   },
   "blog": {
     "title": "ब्लॉग",

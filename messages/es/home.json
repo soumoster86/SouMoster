@@ -14,7 +14,8 @@
     "closedTesting": "Prueba cerrada",
     "inDevelopment": "En desarrollo",
     "comingSoon": "Próximamente",
-    "launching": "Lanzamiento"
+    "launching": "Lanzamiento",
+    "suspended": "Suspendido"
   },
   "ticker": {
     "label": "Catálogo del estudio"

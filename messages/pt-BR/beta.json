@@ -2,7 +2,7 @@
   "header": {
     "badge": "Programa de testes do Google Play",
     "title": "Participe do <highlight>beta fechado</highlight>",
-    "lead": "Nitro Racer, nosso primeiro jogo de corrida, concluiu o teste fechado e já está disponível no Google Play. Cadastre-se para testar o que vem por aí: Lantern Depths, um roguelite por turnos, e Space Hopper estão em desenvolvimento.",
+    "lead": "Lantern Depths, nosso roguelite por turnos, já está no teste fechado do Google Play. Entre no grupo do Google de testadores para jogar hoje e cadastre-se para o que vem por aí: Spin Masters, um jogo de tênis de mesa, está em desenvolvimento.",
     "watchTrailers": "Assista aos trailers no YouTube {handle}",
     "joinGroup": "Entre no grupo do Google de testadores",
     "joinGroupNote": "Entre com a conta Google do seu celular Android, depois participe pelo Google Play e instale. Inscreva-se abaixo também para receber novidades."
@@ -10,7 +10,7 @@
   "perks": {
     "earlyBuilds": {
       "title": "Versões antecipadas exclusivas",
-      "text": "Jogue as versões de teste fechado dos nossos próximos jogos, como Lantern Depths e Space Hopper, pelo Google Play antes do lançamento."
+      "text": "Jogue as versões de teste fechado dos nossos próximos jogos, como Lantern Depths e Spin Masters, pelo Google Play antes do lançamento."
     },
     "devAccess": {
       "title": "Contato direto com o desenvolvedor",
@@ -22,14 +22,14 @@
     }
   },
   "games": {
-    "spaceHopper": "Salte por oito planetas para consertar os Warp Gates",
     "allUpcoming": {
       "name": "Todos os próximos jogos",
       "version": "Acesso VIP",
       "tagline": "Convites para todos os futuros protótipos e versões experimentais"
     },
     "nitroRacer": "Nosso primeiro jogo de corrida: 12 campeonatos, nitro e uma garagem para montar",
-    "lanternDepths": "Um roguelite por turnos em que o óleo é sua vida e sua luz"
+    "lanternDepths": "Um roguelite por turnos em que o óleo é sua vida e sua luz",
+    "spinMasters": "Tênis de mesa com controles por deslize para topspin, backspin e efeito lateral"
   },
   "formCard": {
     "title": "Formulário de inscrição de testadores",
@@ -91,11 +91,11 @@
     },
     "android": {
       "q": "Qual versão do Android é necessária?",
-      "a": "Arena Legends e Road Hopper funcionam no Android 7.0 (API 24) ou superior. Nitro Racer, Time Hopper e Bank Hopper funcionam no Android 8.0 (API 26) ou superior. Space Hopper e Lantern Depths ainda estão em desenvolvimento."
+      "a": "Arena Legends e Road Hopper funcionam no Android 7.0 (API 24) ou superior. Nitro Racer, Time Hopper e Bank Hopper funcionam no Android 8.0 (API 26) ou superior. Lantern Depths está em teste fechado, e Spin Masters ainda está em desenvolvimento."
     },
     "isOpen": {
       "q": "Há algum teste fechado aberto agora?",
-      "a": "No momento, não. Nitro Racer e Arena Legends já concluíram os testes e estão disponíveis no Google Play. Lantern Depths e Space Hopper estão em desenvolvimento: cadastre-se e entre no nosso grupo do Google de testadores para estar entre os primeiros quando os testes fechados deles abrirem."
+      "a": "Sim. Lantern Depths está no teste fechado do Google Play: entre no nosso grupo do Google de testadores com sua conta do Play, aceite o teste no Google Play e instale. Spin Masters está em desenvolvimento: cadastre-se para estar entre os primeiros quando o teste fechado dele abrir."
     },
     "trailers": {
       "q": "Onde posso ver gameplay e trailers?",
