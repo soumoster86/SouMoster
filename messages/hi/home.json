@@ -14,7 +14,8 @@
     "closedTesting": "क्लोज़्ड टेस्ट",
     "inDevelopment": "विकास में",
     "comingSoon": "जल्द आ रहा है",
-    "launching": "लॉन्च"
+    "launching": "लॉन्च",
+    "suspended": "निलंबित"
   },
   "ticker": {
     "label": "स्टूडियो के गेम"

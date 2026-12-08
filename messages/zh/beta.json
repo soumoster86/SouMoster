@@ -2,7 +2,7 @@
   "header": {
     "badge": "Google Play 测试计划",
     "title": "加入<highlight>封闭测试</highlight>",
-    "lead": "我们的首款竞速游戏 Nitro Racer 已完成封闭测试，现已在 Google Play 上线。立即报名，抢先测试接下来的作品：回合制 Roguelite《Lantern Depths》和《Space Hopper》正在开发中。",
+    "lead": "我们的回合制 Roguelite《Lantern Depths》现已进入 Google Play 封闭测试。加入测试者 Google 群组即可立即畅玩，并报名体验接下来的作品：乒乓球游戏《Spin Masters》正在开发中。",
     "watchTrailers": "在 YouTube {handle} 观看预告片",
     "joinGroup": "加入测试者 Google 群组",
     "joinGroupNote": "使用您 Android 手机上的 Google 账号加入，然后在 Google Play 选择加入并安装。也请在下方报名，以便我们随时通知您。"
@@ -10,7 +10,7 @@
   "perks": {
     "earlyBuilds": {
       "title": "独家抢先版本",
-      "text": "在正式发布前，通过 Google Play 抢先体验 Lantern Depths、Space Hopper 等新作的封闭测试版本。"
+      "text": "在正式发布前，通过 Google Play 抢先体验 Lantern Depths、Spin Masters 等新作的封闭测试版本。"
     },
     "devAccess": {
       "title": "直接对话开发者",
@@ -22,14 +22,14 @@
     }
   },
   "games": {
-    "spaceHopper": "跳跃穿越八颗星球，修复 Warp Gates",
     "allUpcoming": {
       "name": "所有即将推出的游戏",
       "version": "VIP 资格",
       "tagline": "受邀体验所有未来的原型和实验版本"
     },
     "nitroRacer": "我们的首款竞速游戏：12 个锦标赛、氮气加速和属于你的车库",
-    "lanternDepths": "回合制 Roguelite：灯油就是你的生命和光亮"
+    "lanternDepths": "回合制 Roguelite：灯油就是你的生命和光亮",
+    "spinMasters": "用滑动操作打出上旋、下旋和侧旋的乒乓球游戏"
   },
   "formCard": {
     "title": "测试者申请表",
@@ -91,11 +91,11 @@
     },
     "android": {
       "q": "需要什么版本的 Android？",
-      "a": "Arena Legends 和 Road Hopper 支持 Android 7.0（API 24）及更高版本。Nitro Racer、Time Hopper 和 Bank Hopper 支持 Android 8.0（API 26）及更高版本。Space Hopper 和 Lantern Depths 仍在开发中。"
+      "a": "Arena Legends 和 Road Hopper 支持 Android 7.0（API 24）及更高版本。Nitro Racer、Time Hopper 和 Bank Hopper 支持 Android 8.0（API 26）及更高版本。Lantern Depths 正在封闭测试中，Spin Masters 仍在开发中。"
     },
     "isOpen": {
       "q": "现在有开放的封闭测试吗？",
-      "a": "暂时没有。Nitro Racer 和 Arena Legends 均已完成测试并在 Google Play 上线。Lantern Depths 和 Space Hopper 正在开发中：立即报名并加入我们的测试者 Google 群组，它们的封闭测试一开放你就能第一时间加入。"
+      "a": "是的。Lantern Depths 现已进入 Google Play 封闭测试：用你的 Play 账号加入我们的测试者 Google 群组，在 Google Play 上选择加入并安装。Spin Masters 正在开发中：立即报名，它的封闭测试一开放你就能第一时间加入。"
     },
     "trailers": {
       "q": "在哪里可以观看游戏实况和预告片？",

@@ -26,8 +26,11 @@ export interface App {
   knownIssues: string[];
   faq: FAQItem[];
   featured?: boolean;
-  /** "launching": approved for production on Google Play but not public yet. */
-  status?: "live" | "launching" | "closed-testing" | "in-development" | "coming-soon";
+  /**
+   * "launching": approved for production on Google Play but not public yet.
+   * "suspended": development is paused and the game is not available.
+   */
+  status?: "live" | "launching" | "closed-testing" | "in-development" | "coming-soon" | "suspended";
   releaseDate: string;
   downloads?: string;
   rating?: number;

@@ -35,6 +35,7 @@ const STATUS_KEY: Record<NonNullable<App["status"]>, string> = {
   "closed-testing": "closedTesting",
   "in-development": "inDevelopment",
   "coming-soon": "comingSoon",
+  suspended: "suspended",
 };
 
 function AssetLink({ href, label }: { href: string; label: string }) {

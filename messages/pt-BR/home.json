@@ -14,7 +14,8 @@
     "closedTesting": "Teste fechado",
     "inDevelopment": "Em desenvolvimento",
     "comingSoon": "Em breve",
-    "launching": "Lançamento"
+    "launching": "Lançamento",
+    "suspended": "Suspenso"
   },
   "ticker": {
     "label": "Catálogo do estúdio"

@@ -13,6 +13,7 @@ import {
   isInDevelopment,
   isInviteOnly,
   isLaunching,
+  isSuspended,
   isUpcoming,
 } from "@/data/apps";
 import { YOUTUBE_URL } from "@/lib/constants";
@@ -60,6 +61,8 @@ export function AppDetailHero({ app }: AppDetailHeroProps) {
                 <Badge variant="secondary">{t("status.inDevelopment")}</Badge>
               ) : app.status === "coming-soon" ? (
                 <Badge variant="secondary">{t("status.comingSoon")}</Badge>
+              ) : isSuspended(app) ? (
+                <Badge>{t("status.suspended")}</Badge>
               ) : null}
               {isInDevelopment(app) ? (
                 hasBuildVersion(app) && (
@@ -81,7 +84,17 @@ export function AppDetailHero({ app }: AppDetailHeroProps) {
               )}
             </div>
             <div className="flex flex-wrap items-center justify-center gap-3 lg:justify-start">
-              {isUpcoming(app) ? (
+              {isSuspended(app) ? (
+                <Button
+                  href={app.youtubeUrl ?? YOUTUBE_URL}
+                  size="lg"
+                  variant="outline"
+                  className="min-h-[54px]"
+                >
+                  <Youtube className="h-5 w-5" />
+                  {t("actions.followOnYouTube")}
+                </Button>
+              ) : isUpcoming(app) ? (
                 <>
                   <Button
                     href={`/beta?game=${app.slug}`}

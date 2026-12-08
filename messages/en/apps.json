@@ -10,6 +10,10 @@
       "title": "{name} is in development",
       "text": "There is no release date yet. Sign up to hear first when testing opens, and follow development on YouTube {handle}."
     },
+    "suspended": {
+      "title": "{name} is suspended",
+      "text": "Development of this game is paused, so there is no testing or release date. Follow YouTube {handle} for any news."
+    },
     "closedTesting": {
       "badge": "Google Play Closed Testing Open",
       "title": "{name} is in Closed Testing",

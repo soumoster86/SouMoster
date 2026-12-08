@@ -12,6 +12,7 @@ export const stageColors: Record<Status, string> = {
   "closed-testing": "bg-secondary",
   "in-development": "bg-primary",
   "coming-soon": "bg-primary",
+  suspended: "bg-zinc-500",
 };
 
 /** Translation keys under home.stages. */
@@ -21,6 +22,7 @@ export const stageKeys: Record<Status, string> = {
   "closed-testing": "closedTesting",
   "in-development": "inDevelopment",
   "coming-soon": "comingSoon",
+  suspended: "suspended",
 };
 
 /** Small status pill: coloured dot plus the short localized stage name. */

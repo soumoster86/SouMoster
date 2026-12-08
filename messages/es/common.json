@@ -42,7 +42,8 @@
     "closedTesting": "Prueba cerrada",
     "inDevelopment": "En desarrollo",
     "comingSoon": "Próximamente",
-    "launching": "Próximo lanzamiento"
+    "launching": "Próximo lanzamiento",
+    "suspended": "Suspendido"
   },
   "genre": {
     "Arcade": "Arcade",
@@ -51,7 +52,8 @@
     "Casual": "Casual",
     "Racing": "Carreras",
     "All": "Todos",
-    "Strategy": "Estrategia"
+    "Strategy": "Estrategia",
+    "Sports": "Deportes"
   },
   "badge": {
     "version": "v{version}",

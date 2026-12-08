@@ -42,7 +42,8 @@
     "closedTesting": "क्लोज़्ड टेस्टिंग",
     "inDevelopment": "डेवलपमेंट में",
     "comingSoon": "जल्द आ रहा है",
-    "launching": "जल्द लॉन्च"
+    "launching": "जल्द लॉन्च",
+    "suspended": "निलंबित"
   },
   "genre": {
     "Arcade": "आर्केड",
@@ -51,7 +52,8 @@
     "Casual": "कैज़ुअल",
     "Racing": "रेसिंग",
     "All": "सभी",
-    "Strategy": "रणनीति"
+    "Strategy": "रणनीति",
+    "Sports": "खेल"
   },
   "badge": {
     "version": "v{version}",

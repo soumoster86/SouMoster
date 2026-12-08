@@ -1,7 +1,7 @@
 {
   "home": {
     "title": "SouMoster Games — Studio de jeux indépendant",
-    "description": "SouMoster Games est un studio indépendant de jeux Android. Téléchargez gratuitement Road Hopper, Bank Hopper, Time Hopper, Arena Legends et Nitro Racer sur Google Play. Space Hopper et Lantern Depths sont en développement. Bandes-annonces sur YouTube @SouMosterGames."
+    "description": "SouMoster Games est un studio indépendant de jeux Android. Téléchargez gratuitement Road Hopper, Bank Hopper, Time Hopper, Arena Legends et Nitro Racer sur Google Play. Lantern Depths est en test fermé et Spin Masters est en développement. Bandes-annonces sur YouTube @SouMosterGames."
   },
   "apps": {
     "title": "Jeux",
@@ -9,11 +9,11 @@
   },
   "about": {
     "title": "À propos",
-    "description": "Découvrez SouMoster Games : des jeux Android indépendants, dont Road Hopper, Bank Hopper, Time Hopper, Arena Legends et Nitro Racer (disponibles), Space Hopper et Lantern Depths (en développement). YouTube @SouMosterGames."
+    "description": "Découvrez SouMoster Games : des jeux Android indépendants, dont Road Hopper, Bank Hopper, Time Hopper, Arena Legends et Nitro Racer (disponibles), Lantern Depths (test fermé), Spin Masters (en développement) et Space Hopper (suspendu). YouTube @SouMosterGames."
   },
   "beta": {
     "title": "Rejoindre la bêta fermée",
-    "description": "Inscrivez-vous pour tester les prochains jeux SouMoster Games, comme Lantern Depths, via le test fermé de Google Play. Nitro Racer et Arena Legends sont désormais disponibles sur Google Play. Bandes-annonces sur YouTube @SouMosterGames."
+    "description": "Rejoignez le test fermé de Lantern Depths sur Google Play et inscrivez-vous pour tester les prochains jeux SouMoster Games, comme Spin Masters. Nitro Racer et Arena Legends sont désormais disponibles sur Google Play. Bandes-annonces sur YouTube @SouMosterGames."
   },
   "contact": {
     "title": "Contact",
@@ -25,7 +25,7 @@
   },
   "press": {
     "title": "Kit presse",
-    "description": "Kit presse SouMoster Games : fiche du studio, fiches des jeux, logos, icônes, bannières, captures d'écran et bandes-annonces de Road Hopper, Bank Hopper, Time Hopper, Arena Legends, Nitro Racer, Space Hopper et Lantern Depths."
+    "description": "Kit presse SouMoster Games : fiche du studio, fiches des jeux, logos, icônes, bannières, captures d'écran et bandes-annonces de Road Hopper, Bank Hopper, Time Hopper, Arena Legends, Nitro Racer, Space Hopper, Lantern Depths et Spin Masters."
   },
   "blog": {
     "title": "Blog",

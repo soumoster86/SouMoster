@@ -10,6 +10,10 @@
       "title": "{name} está en desarrollo",
       "text": "Aún no hay fecha de lanzamiento. Regístrate para enterarte primero cuando abran las pruebas y sigue el desarrollo en YouTube {handle}."
     },
+    "suspended": {
+      "title": "{name} está suspendido",
+      "text": "El desarrollo de este juego está en pausa, así que no hay pruebas ni fecha de lanzamiento. Sigue YouTube {handle} para cualquier novedad."
+    },
     "closedTesting": {
       "badge": "Prueba cerrada abierta en Google Play",
       "title": "{name} está en prueba cerrada",

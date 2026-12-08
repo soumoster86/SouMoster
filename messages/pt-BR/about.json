@@ -14,7 +14,7 @@
     "p1": "A SouMoster Games é um estúdio independente de jogos Android fundado por um desenvolvedor solo apaixonado por criar jogos mobile divertidos, acessíveis e envolventes. O que começou como uma jornada pessoal para aprender desenvolvimento Android virou o compromisso de criar jogos caprichados para jogar a qualquer hora, em qualquer lugar.",
     "p2": "Todo projeto segue uma filosofia simples: <strong>jogos incríveis não precisam ser complicados</strong>. Com controles intuitivos, jogabilidade gostosa e melhorias constantes, a SouMoster Games quer entregar jogos fáceis de aprender, difíceis de largar e divertidos para todas as idades.",
     "p3": "Nosso primeiro jogo, <strong>Road Hopper</strong>, chegou ao Google Play em julho de 2026, com ação arcade rápida, visual limpo e jogo offline. Em outubro de 2026 veio <strong>Bank Hopper</strong>, um assalto a banco jogado com um polegar, e no fim do mesmo mês foi lançado <strong>Time Hopper</strong>, um runner por sete eras construído em torno do Time Hop. Cada um foi lançado depois de um teste fechado com jogadores da nossa comunidade.",
-    "p4": "<strong>Arena Legends</strong>, nosso primeiro jogo de ação, e <strong>Nitro Racer</strong>, nosso primeiro jogo de corrida, concluíram o teste fechado do Google Play e foram lançados em novembro de 2026, levando a SouMoster Games além da série Hopper, para combates de gladiadores e corridas em circuito. <strong>Space Hopper</strong> e <strong>Lantern Depths</strong>, um roguelite por turnos, estão em desenvolvimento. Cada lançamento aproveita as lições do anterior, e o feedback dos jogadores molda cada atualização.",
+    "p4": "<strong>Arena Legends</strong>, nosso primeiro jogo de ação, e <strong>Nitro Racer</strong>, nosso primeiro jogo de corrida, concluíram o teste fechado do Google Play e foram lançados em novembro de 2026, levando a SouMoster Games além da série Hopper, para combates de gladiadores e corridas em circuito. <strong>Lantern Depths</strong>, um roguelite por turnos, já está no teste fechado do Google Play, e <strong>Spin Masters</strong>, nosso primeiro jogo de tênis de mesa, está em desenvolvimento. <strong>Space Hopper</strong> está suspenso no momento. Cada lançamento aproveita as lições do anterior, e o feedback dos jogadores molda cada atualização.",
     "p5": "Acompanhe trailers, gameplay e bastidores no YouTube: <youtube>@SouMosterGames</youtube>. A SouMoster Games está crescendo, mas a missão continua a mesma: criar jogos Android de qualidade, divertidos, caprichados e marcantes."
   },
   "games": {
@@ -99,7 +99,7 @@
       {
         "period": "Agora",
         "title": "O estúdio está crescendo",
-        "description": "Cinco jogos estão disponíveis no Google Play, e Space Hopper e Lantern Depths estão em desenvolvimento. Trailers e gameplay no YouTube @SouMosterGames."
+        "description": "Cinco jogos estão disponíveis no Google Play, Lantern Depths está em teste fechado e Spin Masters está em desenvolvimento. Space Hopper está suspenso no momento. Trailers e gameplay no YouTube @SouMosterGames."
       },
       {
         "period": "O que vem por aí",
@@ -113,7 +113,7 @@
     "title": "Próximos objetivos",
     "items": [
       "Continuar ampliando Arena Legends com novo conteúdo e o feedback dos jogadores",
-      "Continuar ampliando o Nitro Racer com novo conteúdo e o feedback dos jogadores, e levar Space Hopper e Lantern Depths para teste",
+      "Continuar ampliando o Nitro Racer com novo conteúdo e o feedback dos jogadores, levar Lantern Depths do teste fechado ao lançamento e levar Spin Masters para teste",
       "Continuar melhorando Road Hopper, Bank Hopper e Time Hopper com o retorno dos jogadores",
       "Fazer o canal SouMosterGames no YouTube crescer com trailers e diários de desenvolvimento",
       "Lançar pelo menos 3 novos jogos Android até 2027",

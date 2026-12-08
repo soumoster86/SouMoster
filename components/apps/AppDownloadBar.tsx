@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/Button";
 import {
   closedTestingJoinUrl,
   isInviteOnly,
+  isSuspended,
   isUpcoming,
 } from "@/data/apps";
 import type { App } from "@/types";
@@ -28,6 +29,9 @@ export function AppDownloadBar({ app }: AppDownloadBarProps) {
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  // A suspended game has nothing to download or sign up for.
+  if (isSuspended(app)) return null;
 
   return (
     <AnimatePresence>

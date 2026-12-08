@@ -2,6 +2,7 @@ import type { App } from "@/types";
 import {
   ARENA_LEGENDS_PLAY_STORE_URL,
   CLOSED_TESTING_GROUP_URL,
+  LANTERN_DEPTHS_PLAY_STORE_URL,
   NITRO_RACER_PLAY_STORE_URL,
   TIME_HOPPER_PLAY_STORE_URL,
 } from "@/lib/constants";
@@ -453,11 +454,11 @@ const appList: App[] = [
     description:
       "A tap-to-hop arcade adventure across eight planets. Collect Star Cores, dodge drones and collapsing tiles, and restore the galaxy's Warp Gates.",
     longDescription:
-      "Space Hopper is a casual arcade hopper from SouMoster Games, built in Unity 6 and now in development. The galaxy's Warp Gates are damaged: hop lane by lane across eight planets, from Terra Prime and the Moon to Volcanis, Gaia, the Asteroid Belt, Cyber Nexus, Nebula X and the Black Hole, collecting Star Cores to bring them back online. Each world adds its own twist, from lava vents and spring pads to drone traffic, conveyors, fog and gravity pulls. Play Endless Orbit, Adventure Journey with bosses, Speed Run or Galaxy Explorer, with seven heroes and five pets that each bring a real ability. Progress is saved on your device.",
+      "Space Hopper is a casual arcade hopper from SouMoster Games, built in Unity 6. Development is currently suspended. The galaxy's Warp Gates are damaged: hop lane by lane across eight planets, from Terra Prime and the Moon to Volcanis, Gaia, the Asteroid Belt, Cyber Nexus, Nebula X and the Black Hole, collecting Star Cores to bring them back online. Each world adds its own twist, from lava vents and spring pads to drone traffic, conveyors, fog and gravity pulls. Play Endless Orbit, Adventure Journey with bosses, Speed Run or Galaxy Explorer, with seven heroes and five pets that each bring a real ability. Progress is saved on your device.",
     genre: "Arcade",
     category: "Arcade",
     version: "1.0.0",
-    status: "in-development",
+    status: "suspended",
     playStoreUrl: "",
     youtubeUrl: "https://www.youtube.com/@SouMosterGames",
     icon: "/images/space-hopper/icon.png",
@@ -501,13 +502,13 @@ const appList: App[] = [
       },
     ],
     knownIssues: [
-      "Development build: not yet on Google Play",
+      "Development is suspended: the game is not on Google Play",
     ],
     faq: [
       {
         question: "When will Space Hopper be available?",
         answer:
-          "Space Hopper is being prepared for Google Play Closed Testing. There is no public release date yet. Sign up on our Beta page to be invited when testing opens.",
+          "Space Hopper's development is currently suspended, so there is no testing or release date. Follow SouMoster Games on YouTube for any news about the project.",
       },
       {
         question: "How is it different from Road Hopper?",
@@ -811,14 +812,14 @@ const appList: App[] = [
     name: "Lantern Depths",
     tagline: "A light against the deep.",
     description:
-      "A turn-based roguelite where your lantern's oil is your health, your light and your spell fuel. Now in development.",
+      "A turn-based roguelite where your lantern's oil is your health, your light and your spell fuel. Now in Google Play Closed Testing.",
     longDescription:
-      "Lantern Depths is a turn-based roguelite from SouMoster Games, built with Godot and now in development. Your lantern's oil is your health, your light and your spell fuel, all at once: every hit you take dims the flame, so the weaker you get, the less you can see. Descend the Hollow Well one careful step at a time. Nothing moves until you act, so every step is a decision. Flare to stun light-sensitive foes and reveal more, Shut your lantern to sneak, Burn barrels and Kindle fires, and read each enemy's next move before you commit. Pick a relic for every descent, buy from the Merchant, open chests and protect your oil with Lantern Glass. Face rats, leeches, lamp moths, drowned haulers, bilge archers, gloomers and sporelings in the flooded Cistern, ending with the Drowned Bellringer. Death feeds Wellhead Camp, where embers buy new Wicks, unlock the Warden and fill the Archive with creatures, pages and records. Short runs fit a commute, and everything plays with one thumb in portrait.",
+      "Lantern Depths is a turn-based roguelite from SouMoster Games, built with Godot and now in Google Play Closed Testing. Your lantern's oil is your health, your light and your spell fuel, all at once: every hit you take dims the flame, so the weaker you get, the less you can see. Descend the Hollow Well one careful step at a time. Nothing moves until you act, so every step is a decision. Flare to stun light-sensitive foes and reveal more, Shut your lantern to sneak, Burn barrels and Kindle fires, and read each enemy's next move before you commit. Pick a relic for every descent, buy from the Merchant, open chests and protect your oil with Lantern Glass. Face rats, leeches, lamp moths, drowned haulers, bilge archers, gloomers and sporelings in the flooded Cistern, ending with the Drowned Bellringer. Death feeds Wellhead Camp, where embers buy new Wicks, unlock the Warden and fill the Archive with creatures, pages and records. Short runs fit a commute, and everything plays with one thumb in portrait.",
     genre: "Strategy",
     category: "Strategy",
-    version: "0.2.0",
-    status: "in-development",
-    playStoreUrl: "",
+    version: "0.5.2",
+    status: "closed-testing",
+    playStoreUrl: LANTERN_DEPTHS_PLAY_STORE_URL,
     youtubeUrl: "https://www.youtube.com/@SouMosterGames",
     icon: "/images/lantern-depths/icon.png",
     banner: "/images/lantern-depths/banner.webp",
@@ -856,6 +857,14 @@ const appList: App[] = [
     ],
     versionHistory: [
       {
+        version: "0.5.2",
+        date: "2026-12-08",
+        changes: [
+          "Closed Testing build on Google Play",
+          "Save a descent and continue it later",
+        ],
+      },
+      {
         version: "0.2.0",
         date: "2026-11-11",
         changes: [
@@ -865,12 +874,12 @@ const appList: App[] = [
         ],
       },
     ],
-    knownIssues: ["Development build: not yet on Google Play"],
+    knownIssues: [],
     faq: [
       {
         question: "When will Lantern Depths be available?",
         answer:
-          "Lantern Depths is in development and has no release date yet. Sign up on our Beta page to hear first when testing opens.",
+          "Lantern Depths is in Google Play Closed Testing now. Join the tester Google Group with your Play account, opt in on Google Play and install. There is no public release date yet.",
       },
       {
         question: "What kind of game is it?",
@@ -891,6 +900,78 @@ const appList: App[] = [
     featured: false,
     releaseDate: "2026-11-11",
   },
+  {
+    slug: "spin-masters",
+    name: "Spin Masters",
+    tagline: "Read the spin. Own the table.",
+    description:
+      "A landscape table tennis game with swipe controls for topspin, backspin and sidespin. Now in development.",
+    longDescription:
+      "Spin Masters is a table tennis game from SouMoster Games, built natively in Kotlin and now in development. Serve with a tap, then swipe and release as the ball reaches your side: swipe up for topspin, down for backspin, and bend the swipe to curve the ball with sidespin. Learn the basics in a guided first lesson, then master contact, aim, depth, blocks and reading rotation in the 12-lesson Spin Academy. Play Quick Match against eight rivals across four venues, from Club Beginnings and the City Circuit to the Coastal Invitational and the Masters Finals, with three difficulty settings and Arcade or Standard scoring. The Career Tour has 24 events across four chapters, each with rival matches, skill tests and a cup, and 12 Challenges test comebacks, placement and endurance. Earn Club Coins and XP, choose your athlete and customise your table in the Locker. It plays offline.",
+    genre: "Sports",
+    category: "Sports",
+    version: "0.5.4",
+    status: "in-development",
+    playStoreUrl: "",
+    youtubeUrl: "https://www.youtube.com/@SouMosterGames",
+    icon: "/images/spin-masters/icon.png",
+    banner: "/images/spin-masters/banner.webp",
+    screenshotOrientation: "landscape",
+    screenshots: [],
+    features: [
+      "SouMoster Games' first sports game: offline table tennis in landscape",
+      "Swipe controls: up for topspin, down for backspin, bend the swipe for sidespin",
+      "Quick Match against eight rivals, each with their own style and tactics",
+      "Four venues: Club Beginnings, City Circuit, Coastal Invitational and Masters Finals",
+      "Spin Academy: 12 lessons from first contact to point construction",
+      "Career Tour: 24 events across four chapters, with Bronze, Silver and Gold medals",
+      "12 Challenges: comebacks, placement drills and endurance rallies",
+      "Three difficulty settings, Arcade or Standard scoring and optional beginner assistance",
+      "Choose your athlete, earn Club Coins and XP, and customise your table in the Locker",
+    ],
+    howToPlay: [
+      "Tap Serve when it is your turn to serve",
+      "Swipe across the lower court and release as the ball reaches your side",
+      "Swipe up for topspin or down for backspin",
+      "Bend the middle of a swipe to add sidespin and curve the ball",
+      "Read your rival's spin before you return it",
+      "Clear Academy lessons and Career events to unlock new venues",
+    ],
+    versionHistory: [
+      {
+        version: "0.5.4",
+        date: "2026-12-08",
+        changes: [
+          "Development build: Quick Match, Spin Academy, Career Tour and Challenges",
+          "Eight rivals with their own match animations across four venues",
+          "Two original music tracks for menus and matches",
+        ],
+      },
+    ],
+    knownIssues: ["Development build: not yet on Google Play"],
+    faq: [
+      {
+        question: "When will Spin Masters be available?",
+        answer:
+          "Spin Masters is in development and has no release date yet. Sign up on our Beta page to hear first when testing opens.",
+      },
+      {
+        question: "How do I control my shots?",
+        answer:
+          "Swipe and release as the ball reaches your side. Swipe up for topspin or down for backspin, and bend the swipe for sidespin. Beginner assistance gives you a larger window to return the ball.",
+      },
+      {
+        question: "Does it work offline?",
+        answer: "Yes. Spin Masters is designed to play offline, with progress saved on your device.",
+      },
+      {
+        question: "What devices will it support?",
+        answer: "Android 8.0 (API 26) and newer, in landscape.",
+      },
+    ],
+    featured: false,
+    releaseDate: "2026-12-08",
+  },
 ];
 
 /** Closed-testing games use the shared tester Google Group unless they set their own. */
@@ -906,6 +987,11 @@ export function isInviteOnly(app: App): boolean {
 
 export function isInDevelopment(app: App): boolean {
   return app.status === "in-development" || app.status === "coming-soon";
+}
+
+/** Development is paused: the game can't be downloaded or tested. */
+export function isSuspended(app: App): boolean {
+  return app.status === "suspended";
 }
 
 export function isLaunching(app: App): boolean {
