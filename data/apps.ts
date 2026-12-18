@@ -919,7 +919,16 @@ const appList: App[] = [
     icon: "/images/spin-masters/icon.png",
     banner: "/images/spin-masters/banner.webp",
     screenshotOrientation: "landscape",
-    screenshots: [],
+    screenshots: [
+      "/images/spin-masters/screen-coastal-match.webp",
+      "/images/spin-masters/screen-game-modes.webp",
+      "/images/spin-masters/screen-career-tour.webp",
+      "/images/spin-masters/screen-challenges.webp",
+      "/images/spin-masters/screen-rally-rush.webp",
+      "/images/spin-masters/screen-guided-training.webp",
+      "/images/spin-masters/screen-choose-your-athlete.webp",
+      "/images/spin-masters/screen-locker.webp",
+    ],
     features: [
       "Now in Google Play Closed Testing: join the tester Google Group, then opt in and install",
       "SouMoster Games' first sports game: offline table tennis in landscape",
