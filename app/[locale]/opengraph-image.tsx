@@ -189,7 +189,7 @@ export default async function Image() {
           }}
         >
           <div style={{ width: 10, height: 10, borderRadius: 5, backgroundColor: "#FFB703" }} />
-          <span>Arena Legends Now Live</span>
+          <span>Nitro Racer Now Live</span>
         </div>
 
         <div
@@ -207,7 +207,7 @@ export default async function Image() {
           }}
         >
           <div style={{ width: 10, height: 10, borderRadius: 5, backgroundColor: "#6C63FF" }} />
-          <span>Nitro Racer Out Now</span>
+          <span>Spin Masters Closed Test</span>
         </div>
       </div>
     </div>,

@@ -489,8 +489,8 @@
   },
   "lantern-depths": {
     "tagline": "Uma luz contra as profundezas.",
-    "description": "Um roguelite por turnos em que o óleo da sua lanterna é sua vida, sua luz e sua energia. Já no teste fechado do Google Play.",
-    "longDescription": "Lantern Depths é um roguelite por turnos da SouMoster Games, desenvolvido com Godot e agora no teste fechado do Google Play. O óleo da sua lanterna é ao mesmo tempo sua vida, sua luz e sua energia: cada golpe recebido enfraquece a chama, e quanto mais fraco você fica, menos enxerga. Desça o Poço oco passo a passo. Nada se move até você agir, então cada passo é uma decisão. Use Lampejo para atordoar inimigos sensíveis à luz e enxergar mais longe, feche a lanterna para se esgueirar, queime barris, acenda fogueiras e leia o próximo movimento de cada inimigo antes de agir. Escolha uma relíquia a cada descida, compre do Mercador, abra baús e proteja seu óleo com o Vidro da lanterna. Enfrente ratos, sanguessugas, mariposas, carregadores afogados, arqueiros do porão, espreitadores e esporinhos na Cisterna inundada, até o Sineiro afogado. Cada morte alimenta o Acampamento do poço, onde as brasas compram novos pavios, desbloqueiam o Guardião e enchem o Arquivo com criaturas, páginas e recordes. Partidas curtas, ideais para o trajeto, jogadas com um só polegar na vertical.",
+    "description": "Um roguelite por turnos em que o óleo da sua lanterna é sua vida, sua luz e sua energia. Teste fechado concluído e acesso à produção solicitado no Google Play.",
+    "longDescription": "Lantern Depths é um roguelite por turnos da SouMoster Games, desenvolvido com Godot. Concluiu o teste fechado do Google Play e solicitamos o acesso à produção. O óleo da sua lanterna é ao mesmo tempo sua vida, sua luz e sua energia: cada golpe recebido enfraquece a chama, e quanto mais fraco você fica, menos enxerga. Desça o Poço oco passo a passo. Nada se move até você agir, então cada passo é uma decisão. Use Lampejo para atordoar inimigos sensíveis à luz e enxergar mais longe, feche a lanterna para se esgueirar, queime barris, acenda fogueiras e leia o próximo movimento de cada inimigo antes de agir. Escolha uma relíquia a cada descida, compre do Mercador, abra baús e proteja seu óleo com o Vidro da lanterna. Enfrente ratos, sanguessugas, mariposas, carregadores afogados, arqueiros do porão, espreitadores e esporinhos na Cisterna inundada, até o Sineiro afogado. Cada morte alimenta o Acampamento do poço, onde as brasas compram novos pavios, desbloqueiam o Guardião e enchem o Arquivo com criaturas, páginas e recordes. Partidas curtas, ideais para o trajeto, jogadas com um só polegar na vertical.",
     "features": [
       "O primeiro roguelite da SouMoster Games: por turnos, partidas curtas e jogo com uma mão na vertical",
       "Um recurso, três funções: o óleo é sua vida, o raio da sua luz e a energia das suas habilidades",
@@ -517,7 +517,7 @@
     "faq": [
       {
         "question": "Quando Lantern Depths estará disponível?",
-        "answer": "Lantern Depths já está no teste fechado do Google Play. Entre no grupo do Google de testadores com sua conta do Play, aceite o teste no Google Play e instale. Ainda não há data de lançamento público."
+        "answer": "Solicitamos o acesso à produção do Google Play após o teste fechado. Assim que o Google aprovar, Lantern Depths estará disponível no Google Play. Ainda não há data exata: cadastre-se na nossa página Beta para ser avisado quando sair."
       },
       {
         "question": "Que tipo de jogo é?",
@@ -546,9 +546,10 @@
   },
   "spin-masters": {
     "tagline": "Leia o efeito. Domine a mesa.",
-    "description": "Um jogo de tênis de mesa na horizontal com controles por deslize para topspin, backspin e efeito lateral. Em desenvolvimento.",
-    "longDescription": "Spin Masters é um jogo de tênis de mesa da SouMoster Games, feito nativamente em Kotlin e agora em desenvolvimento. Saque com um toque, depois deslize e solte quando a bola chegar ao seu lado: deslize para cima para topspin, para baixo para backspin e curve o gesto para dar efeito lateral. Aprenda o básico numa primeira lição guiada e domine contato, direção, profundidade, bloqueios e leitura de efeito nas 12 lições da Spin Academy. Jogue partidas rápidas contra oito rivais em quatro locais, de Club Beginnings e City Circuit a Coastal Invitational e Masters Finals, com três níveis de dificuldade e pontuação Arcade ou Padrão. O Career Tour tem 24 eventos em quatro capítulos, cada um com partidas, testes de habilidade e uma copa, e 12 desafios testam viradas, colocação e resistência. Ganhe Club Coins e XP, escolha seu atleta e personalize sua mesa no Locker. Funciona offline.",
+    "description": "Um jogo de tênis de mesa na horizontal com controles por deslize para topspin, backspin e efeito lateral. No teste fechado do Google Play.",
+    "longDescription": "Spin Masters é um jogo de tênis de mesa da SouMoster Games, feito nativamente em Kotlin e agora no teste fechado do Google Play. Saque com um toque, depois deslize e solte quando a bola chegar ao seu lado: deslize para cima para topspin, para baixo para backspin e curve o gesto para dar efeito lateral. Aprenda o básico numa primeira lição guiada e domine contato, direção, profundidade, bloqueios e leitura de efeito nas 12 lições da Spin Academy. Jogue partidas rápidas contra oito rivais em quatro locais, de Club Beginnings e City Circuit a Coastal Invitational e Masters Finals, com três níveis de dificuldade e pontuação Arcade ou Padrão. O Career Tour tem 24 eventos em quatro capítulos, cada um com partidas, testes de habilidade e uma copa, e 12 desafios testam viradas, colocação e resistência. Ganhe Club Coins e XP, escolha seu atleta e personalize sua mesa no Locker. Funciona offline.",
     "features": [
+      "No teste fechado do Google Play: entre no grupo do Google de testadores, participe e instale",
       "O primeiro jogo de esporte da SouMoster Games: tênis de mesa offline na horizontal",
       "Controles por deslize: para cima para topspin, para baixo para backspin, curve o gesto para efeito lateral",
       "Partida rápida contra oito rivais, cada um com seu estilo e tática",
@@ -556,6 +557,7 @@
       "Spin Academy: 12 lições, do primeiro contato à construção do ponto",
       "Career Tour: 24 eventos em quatro capítulos, com medalhas de bronze, prata e ouro",
       "12 desafios: viradas, treinos de colocação e trocas de resistência",
+      "Rally Rush: encadeie o máximo de devoluções possível em uma única partida",
       "Três níveis de dificuldade, pontuação Arcade ou Padrão e assistência opcional para iniciantes",
       "Escolha seu atleta, ganhe Club Coins e XP e personalize sua mesa no Locker"
     ],
@@ -567,13 +569,11 @@
       "Leia o efeito do rival antes de devolver",
       "Conclua lições e eventos de carreira para desbloquear novos locais"
     ],
-    "knownIssues": [
-      "Versão de desenvolvimento: ainda não está no Google Play"
-    ],
+    "knownIssues": [],
     "faq": [
       {
-        "question": "Quando Spin Masters estará disponível?",
-        "answer": "Spin Masters está em desenvolvimento e ainda não tem data de lançamento. Inscreva-se na nossa página Beta para saber primeiro quando os testes abrirem."
+        "question": "Como jogo Spin Masters agora?",
+        "answer": "Spin Masters está no teste fechado do Google Play. Entre no nosso grupo do Google de testadores com a conta do Google do seu celular Android, participe pela página do Play e instale Spin Masters pelo Google Play. Ainda não há data de lançamento público."
       },
       {
         "question": "Como controlo meus golpes?",
@@ -589,6 +589,12 @@
       }
     ],
     "versionHistory": {
+      "0.5.9": [
+        "Versão de teste fechado no Google Play: Quick Match, Career Tour, Spin Academy, Challenges e Rally Rush",
+        "A tela permanece ligada durante partidas e exercícios",
+        "Movimentos da mão livre aprimorados e lançamentos de saque visíveis para os dois atletas e os oito rivais",
+        "Animações mais claras do golpe de topspin e do contato da raquete no backhand"
+      ],
       "0.5.4": [
         "Versão de desenvolvimento: partida rápida, Spin Academy, Career Tour e desafios",
         "Oito rivais com animações próprias em quatro locais",

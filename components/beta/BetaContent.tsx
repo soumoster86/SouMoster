@@ -30,6 +30,7 @@ import {
   BANK_HOPPER_PLAY_STORE_URL,
   CLOSED_TESTING_GROUP_URL,
   NITRO_RACER_PLAY_STORE_URL,
+  SPIN_MASTERS_PLAY_STORE_URL,
   PLAY_STORE_APP_URL,
   SUPPORT_EMAIL,
   TIME_HOPPER_PLAY_STORE_URL,
@@ -50,20 +51,13 @@ interface GameOption {
 
 const GAME_OPTIONS: GameOption[] = [
   {
-    id: "lantern-depths",
-    name: "Lantern Depths",
-    version: "v0.5.2",
-    taglineKey: "lanternDepths",
-    icon: "/images/lantern-depths/icon.png",
-    status: "active-testing",
-  },
-  {
     id: "spin-masters",
     name: "Spin Masters",
-    version: "Dev build 0.5.4",
+    version: "v0.5.9",
     taglineKey: "spinMasters",
     icon: "/images/spin-masters/icon.png",
-    status: "coming-soon",
+    status: "active-testing",
+    recommended: true,
   },
   {
     id: "all-upcoming",
@@ -72,7 +66,6 @@ const GAME_OPTIONS: GameOption[] = [
     taglineKey: "allUpcoming.tagline",
     icon: "/icon.svg",
     status: "active-testing",
-    recommended: true,
   },
 ];
 
@@ -104,7 +97,7 @@ function BetaForm() {
     ) {
       return [initialGameParam];
     }
-    return ["all-upcoming"];
+    return ["spin-masters"];
   });
 
   const [formData, setFormData] = useState({
@@ -244,6 +237,17 @@ function BetaForm() {
                         <ExternalLink className="h-3 w-3" />
                       </a>
                     ),
+                    play: (chunks) => (
+                      <a
+                        href={SPIN_MASTERS_PLAY_STORE_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-primary inline-flex items-center gap-1 font-semibold hover:underline"
+                      >
+                        <span>{chunks}</span>
+                        <ExternalLink className="h-3 w-3" />
+                      </a>
+                    ),
                   })}
                 </span>
               </li>
@@ -252,6 +256,13 @@ function BetaForm() {
         </div>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+          <GooglePlayBadge
+            href={SPIN_MASTERS_PLAY_STORE_URL}
+            size="md"
+            subtext={tc("testBuildOn")}
+            title="Spin Masters"
+            ariaLabel={tc("downloadTestBuild", { name: "Spin Masters" })}
+          />
           <GooglePlayBadge
             href={NITRO_RACER_PLAY_STORE_URL}
             size="md"

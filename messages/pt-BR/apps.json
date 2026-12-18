@@ -33,7 +33,10 @@
     "launching": {
       "badge": "Aprovado para produção",
       "title": "{name} chega em breve",
-      "text": "O Google Play aprovou {name} para produção, e a versão {version} será lançada em breve. Receba um aviso assim que sair e veja os trailers no YouTube {handle}."
+      "text": "O Google Play aprovou {name} para produção, e a versão {version} será lançada em breve. Receba um aviso assim que sair e veja os trailers no YouTube {handle}.",
+      "reviewBadge": "Produção solicitada",
+      "reviewTitle": "{name} aguarda a aprovação de produção",
+      "reviewText": "Solicitamos o acesso à produção do Google Play para {name}. Assim que o Google aprovar, {name} estará disponível. Seja avisado assim que sair e veja os trailers no YouTube {handle}."
     }
   }
 }

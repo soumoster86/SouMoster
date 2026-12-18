@@ -3,7 +3,10 @@ import type { Stat } from "@/types";
 
 const liveCount = apps.filter((app) => app.status === "live").length;
 const inProgressCount = apps.filter(
-  (app) => app.status === "closed-testing" || app.status === "in-development",
+  (app) =>
+    app.status === "closed-testing" ||
+    app.status === "launching" ||
+    app.status === "in-development",
 ).length;
 
 /** `key` is a translation key under home.stats. Game counts follow data/apps.ts. */

@@ -2,7 +2,7 @@
   "header": {
     "badge": "Google Play Testing Program",
     "title": "Join the <highlight>Closed Beta</highlight>",
-    "lead": "Lantern Depths, our turn-based roguelite, is now in Google Play Closed Testing. Join the tester Google Group to play it today, and sign up for what's next: Spin Masters, a table tennis game, is in development.",
+    "lead": "Spin Masters, our table tennis game, is now in Google Play Closed Testing. Join the tester Google Group to play it today. Lantern Depths has finished testing and is awaiting Google Play production approval.",
     "watchTrailers": "Watch trailers on YouTube {handle}",
     "joinGroup": "Join the tester Google Group",
     "joinGroupNote": "Join with the Google account on your Android phone, then opt in on Google Play and install. Sign up below too so we can keep you posted."
@@ -10,7 +10,7 @@
   "perks": {
     "earlyBuilds": {
       "title": "Exclusive Early Builds",
-      "text": "Play Closed Testing builds of upcoming titles, like Lantern Depths and Spin Masters, through Google Play before public release."
+      "text": "Play Closed Testing builds of new games, like Spin Masters, through Google Play before public release."
     },
     "devAccess": {
       "title": "Direct Developer Access",
@@ -34,7 +34,7 @@
   "formCard": {
     "title": "Tester Application Form",
     "subtitle": "Fill out the form below. Google Play will email you with your opt-in confirmation link once your account is enrolled.",
-    "tip": "<strong>Tip:</strong> Use the email of the Google account signed in to the Play Store on your phone, and join our tester Google Group with that same account. Group members can opt in to the Nitro Racer closed test and install it from Google Play.",
+    "tip": "<strong>Tip:</strong> Use the email of the Google account signed in to the Play Store on your phone, and join our tester Google Group with that same account. Group members can opt in to the Spin Masters closed test and install it from Google Play.",
     "loading": "Loading tester form..."
   },
   "form": {
@@ -65,7 +65,7 @@
     "consentRequired": "Please confirm agreement to receive testing invitations.",
     "success": "You're signed up! We'll invite your email to the Google Play Closed Testing track soon.",
     "failed": "Submission failed. Please try again.",
-    "tip": "<strong>Tip:</strong> Use the email of the Google account signed in to the Play Store on your phone, and join our tester Google Group with that same account. When our next closed test opens, group members can opt in and install it from Google Play."
+    "tip": "<strong>Tip:</strong> Use the email of the Google account signed in to the Play Store on your phone, and join our tester Google Group with that same account. Group members can opt in to the Spin Masters closed test and install it from Google Play."
   },
   "success": {
     "badge": "Application Confirmed",
@@ -74,7 +74,7 @@
     "nextTitle": "What happens next?",
     "step1": "Join our tester Google Group with the same Google account: <group>groups.google.com/g/roadhopper</group>",
     "step2": "You'll receive an opt-in web link (or email invite). Click <em>\"Join on the web / Join on Android\"</em> to accept.",
-    "step3": "When the next closed test opens, we'll email you. Opt in from the link, then install the test build from the Google Play Store on your device.",
+    "step3": "Once you've opted in, install the closed test from the Google Play Store on your device: <play>Spin Masters on Google Play</play>",
     "registerAnother": "Register Another Device"
   },
   "faq": {
@@ -91,11 +91,11 @@
     },
     "android": {
       "q": "What Android version is required?",
-      "a": "Arena Legends and Road Hopper support Android 7.0 (API 24) and newer. Nitro Racer, Time Hopper and Bank Hopper support Android 8.0 (API 26) and newer. Lantern Depths is in Closed Testing, and Spin Masters is still in development."
+      "a": "Arena Legends and Road Hopper support Android 7.0 (API 24) and newer. Nitro Racer, Time Hopper, Bank Hopper and Spin Masters support Android 8.0 (API 26) and newer. Lantern Depths is awaiting Google Play production approval."
     },
     "isOpen": {
       "q": "Is a closed test open right now?",
-      "a": "Yes. Lantern Depths is in Google Play Closed Testing now: join our tester Google Group with your Play account, opt in on Google Play and install. Spin Masters is in development, so sign up to be first in line when its closed test opens."
+      "a": "Yes. Spin Masters is in Google Play Closed Testing now: join our tester Google Group with your Play account, opt in on Google Play and install. Lantern Depths has finished testing and is awaiting Google Play production approval."
     },
     "trailers": {
       "q": "Where can I watch gameplay and trailers?",

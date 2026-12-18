@@ -83,13 +83,13 @@ export default async function AppPage({ params }: AppPageProps) {
               <div className="space-y-2">
                 <span className="border-accent/40 bg-accent/20 text-accent inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold">
                   <Rocket className="h-3.5 w-3.5" />
-                  {t("launching.badge")}
+                  {t(app.productionReview ? "launching.reviewBadge" : "launching.badge")}
                 </span>
                 <h2 className="font-heading text-text text-2xl font-bold sm:text-3xl">
-                  {t("launching.title", { name: app.name })}
+                  {t(app.productionReview ? "launching.reviewTitle" : "launching.title", { name: app.name })}
                 </h2>
                 <p className="text-muted max-w-xl text-sm leading-relaxed">
-                  {t("launching.text", {
+                  {t(app.productionReview ? "launching.reviewText" : "launching.text", {
                     name: app.name,
                     version: app.version,
                     handle: YOUTUBE_HANDLE,

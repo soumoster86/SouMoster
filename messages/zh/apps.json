@@ -33,7 +33,10 @@
     "launching": {
       "badge": "已获准正式发布",
       "title": "{name} 即将上线",
-      "text": "Google Play 已批准 {name} 正式发布，{version} 版本即将上线。上线后第一时间通知您，也可以在 YouTube {handle} 观看预告片。"
+      "text": "Google Play 已批准 {name} 正式发布，{version} 版本即将上线。上线后第一时间通知您，也可以在 YouTube {handle} 观看预告片。",
+      "reviewBadge": "已申请正式版",
+      "reviewTitle": "{name} 正在等待正式版审批",
+      "reviewText": "我们已为 {name} 申请 Google Play 正式版权限。Google 审批通过后，{name} 即可上线。上线时第一时间获得通知，并在 YouTube {handle} 观看预告片。"
     }
   }
 }

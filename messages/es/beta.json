@@ -2,7 +2,7 @@
   "header": {
     "badge": "Programa de pruebas de Google Play",
     "title": "Únete a la <highlight>beta cerrada</highlight>",
-    "lead": "Lantern Depths, nuestro roguelite por turnos, ya está en la prueba cerrada de Google Play. Únete al grupo de Google de testers para jugarlo hoy y regístrate para lo que viene: Spin Masters, un juego de tenis de mesa, está en desarrollo.",
+    "lead": "Spin Masters, nuestro juego de tenis de mesa, ya está en la prueba cerrada de Google Play. Únete al grupo de Google de testers para jugarlo hoy. Lantern Depths terminó sus pruebas y espera la aprobación de producción de Google Play.",
     "watchTrailers": "Mira los tráileres en YouTube {handle}",
     "joinGroup": "Únete al grupo de Google de testers",
     "joinGroupNote": "Únete con la cuenta de Google de tu teléfono Android, luego inscríbete en Google Play e instala. Regístrate también abajo para recibir novedades."
@@ -10,7 +10,7 @@
   "perks": {
     "earlyBuilds": {
       "title": "Versiones anticipadas exclusivas",
-      "text": "Juega a las versiones de prueba cerrada de nuestros próximos juegos, como Lantern Depths y Spin Masters, a través de Google Play antes de su lanzamiento."
+      "text": "Juega a las versiones de prueba cerrada de nuestros nuevos juegos, como Spin Masters, a través de Google Play antes de su lanzamiento."
     },
     "devAccess": {
       "title": "Contacto directo con el desarrollador",
@@ -34,7 +34,7 @@
   "formCard": {
     "title": "Formulario de registro de testers",
     "subtitle": "Rellena el formulario. Google Play te enviará por correo tu enlace de confirmación cuando tu cuenta esté inscrita.",
-    "tip": "<strong>Consejo:</strong> usa el correo de la cuenta de Google con la que inicias sesión en Play Store en tu teléfono, y únete a nuestro grupo de Google de testers con esa misma cuenta. Los miembros del grupo pueden unirse a la prueba cerrada de Nitro Racer e instalarlo desde Google Play.",
+    "tip": "<strong>Consejo:</strong> usa el correo de la cuenta de Google con la que inicias sesión en Play Store en tu teléfono y únete a nuestro grupo de Google de testers con esa misma cuenta. Los miembros del grupo pueden inscribirse en la prueba cerrada de Spin Masters e instalarla desde Google Play.",
     "loading": "Cargando el formulario..."
   },
   "form": {
@@ -65,7 +65,7 @@
     "consentRequired": "Confirma que aceptas recibir invitaciones a las pruebas.",
     "success": "¡Te has registrado! Pronto invitaremos tu correo al canal de prueba cerrada de Google Play.",
     "failed": "No se pudo enviar. Inténtalo de nuevo.",
-    "tip": "<strong>Consejo:</strong> usa el correo de la cuenta de Google con la que inicias sesión en Play Store en tu teléfono y únete a nuestro grupo de Google de testers con esa misma cuenta. Cuando abramos la próxima prueba cerrada, los miembros del grupo podrán inscribirse e instalarla desde Google Play."
+    "tip": "<strong>Consejo:</strong> usa el correo de la cuenta de Google con la que inicias sesión en Play Store en tu teléfono y únete a nuestro grupo de Google de testers con esa misma cuenta. Los miembros del grupo pueden inscribirse en la prueba cerrada de Spin Masters e instalarla desde Google Play."
   },
   "success": {
     "badge": "Solicitud confirmada",
@@ -74,7 +74,7 @@
     "nextTitle": "¿Qué pasa ahora?",
     "step1": "Únete a nuestro grupo de Google de testers con la misma cuenta de Google: <group>groups.google.com/g/roadhopper</group>",
     "step2": "Recibirás un enlace de inscripción (o una invitación por correo). Pulsa <em>«Unirse en la web / Unirse en Android»</em> para aceptar.",
-    "step3": "Cuando abramos la próxima prueba cerrada, te enviaremos un correo. Inscríbete desde el enlace e instala la versión de prueba desde Google Play Store en tu dispositivo.",
+    "step3": "Cuando te hayas inscrito, instala la prueba cerrada desde Google Play Store en tu dispositivo: <play>Spin Masters en Google Play</play>",
     "registerAnother": "Registrar otro dispositivo"
   },
   "faq": {
@@ -91,11 +91,11 @@
     },
     "android": {
       "q": "¿Qué versión de Android necesito?",
-      "a": "Arena Legends y Road Hopper funcionan en Android 7.0 (API 24) o posterior. Nitro Racer, Time Hopper y Bank Hopper funcionan en Android 8.0 (API 26) o posterior. Lantern Depths está en prueba cerrada y Spin Masters sigue en desarrollo."
+      "a": "Arena Legends y Road Hopper son compatibles con Android 7.0 (API 24) y posteriores. Nitro Racer, Time Hopper, Bank Hopper y Spin Masters son compatibles con Android 8.0 (API 26) y posteriores. Lantern Depths espera la aprobación de producción de Google Play."
     },
     "isOpen": {
       "q": "¿Hay alguna prueba cerrada abierta ahora?",
-      "a": "Sí. Lantern Depths ya está en la prueba cerrada de Google Play: únete a nuestro grupo de Google de testers con tu cuenta de Play, acepta la invitación en Google Play e instálalo. Spin Masters está en desarrollo: regístrate para ser de los primeros cuando abra su prueba cerrada."
+      "a": "Sí. Spin Masters está en la prueba cerrada de Google Play: únete a nuestro grupo de Google de testers con tu cuenta de Play, inscríbete en Google Play e instálalo. Lantern Depths terminó sus pruebas y espera la aprobación de producción de Google Play."
     },
     "trailers": {
       "q": "¿Dónde puedo ver gameplay y tráileres?",

@@ -4,6 +4,7 @@ import {
   CLOSED_TESTING_GROUP_URL,
   LANTERN_DEPTHS_PLAY_STORE_URL,
   NITRO_RACER_PLAY_STORE_URL,
+  SPIN_MASTERS_PLAY_STORE_URL,
   TIME_HOPPER_PLAY_STORE_URL,
 } from "@/lib/constants";
 
@@ -812,13 +813,14 @@ const appList: App[] = [
     name: "Lantern Depths",
     tagline: "A light against the deep.",
     description:
-      "A turn-based roguelite where your lantern's oil is your health, your light and your spell fuel. Now in Google Play Closed Testing.",
+      "A turn-based roguelite where your lantern's oil is your health, your light and your spell fuel. Closed Testing is complete, and we've applied for Google Play production access.",
     longDescription:
-      "Lantern Depths is a turn-based roguelite from SouMoster Games, built with Godot and now in Google Play Closed Testing. Your lantern's oil is your health, your light and your spell fuel, all at once: every hit you take dims the flame, so the weaker you get, the less you can see. Descend the Hollow Well one careful step at a time. Nothing moves until you act, so every step is a decision. Flare to stun light-sensitive foes and reveal more, Shut your lantern to sneak, Burn barrels and Kindle fires, and read each enemy's next move before you commit. Pick a relic for every descent, buy from the Merchant, open chests and protect your oil with Lantern Glass. Face rats, leeches, lamp moths, drowned haulers, bilge archers, gloomers and sporelings in the flooded Cistern, ending with the Drowned Bellringer. Death feeds Wellhead Camp, where embers buy new Wicks, unlock the Warden and fill the Archive with creatures, pages and records. Short runs fit a commute, and everything plays with one thumb in portrait.",
+      "Lantern Depths is a turn-based roguelite from SouMoster Games, built with Godot. It has finished Google Play Closed Testing, and we've applied for production access. Your lantern's oil is your health, your light and your spell fuel, all at once: every hit you take dims the flame, so the weaker you get, the less you can see. Descend the Hollow Well one careful step at a time. Nothing moves until you act, so every step is a decision. Flare to stun light-sensitive foes and reveal more, Shut your lantern to sneak, Burn barrels and Kindle fires, and read each enemy's next move before you commit. Pick a relic for every descent, buy from the Merchant, open chests and protect your oil with Lantern Glass. Face rats, leeches, lamp moths, drowned haulers, bilge archers, gloomers and sporelings in the flooded Cistern, ending with the Drowned Bellringer. Death feeds Wellhead Camp, where embers buy new Wicks, unlock the Warden and fill the Archive with creatures, pages and records. Short runs fit a commute, and everything plays with one thumb in portrait.",
     genre: "Strategy",
     category: "Strategy",
     version: "0.5.2",
-    status: "closed-testing",
+    status: "launching",
+    productionReview: true,
     playStoreUrl: LANTERN_DEPTHS_PLAY_STORE_URL,
     youtubeUrl: "https://www.youtube.com/@SouMosterGames",
     icon: "/images/lantern-depths/icon.png",
@@ -879,7 +881,7 @@ const appList: App[] = [
       {
         question: "When will Lantern Depths be available?",
         answer:
-          "Lantern Depths is in Google Play Closed Testing now. Join the tester Google Group with your Play account, opt in on Google Play and install. There is no public release date yet.",
+          "We've applied for Google Play production access after Closed Testing. Once Google approves it, Lantern Depths goes live on Google Play. There is no exact date yet, so sign up on our Beta page to hear the moment it's out.",
       },
       {
         question: "What kind of game is it?",
@@ -905,20 +907,21 @@ const appList: App[] = [
     name: "Spin Masters",
     tagline: "Read the spin. Own the table.",
     description:
-      "A landscape table tennis game with swipe controls for topspin, backspin and sidespin. Now in development.",
+      "A landscape table tennis game with swipe controls for topspin, backspin and sidespin. Now in Google Play Closed Testing.",
     longDescription:
-      "Spin Masters is a table tennis game from SouMoster Games, built natively in Kotlin and now in development. Serve with a tap, then swipe and release as the ball reaches your side: swipe up for topspin, down for backspin, and bend the swipe to curve the ball with sidespin. Learn the basics in a guided first lesson, then master contact, aim, depth, blocks and reading rotation in the 12-lesson Spin Academy. Play Quick Match against eight rivals across four venues, from Club Beginnings and the City Circuit to the Coastal Invitational and the Masters Finals, with three difficulty settings and Arcade or Standard scoring. The Career Tour has 24 events across four chapters, each with rival matches, skill tests and a cup, and 12 Challenges test comebacks, placement and endurance. Earn Club Coins and XP, choose your athlete and customise your table in the Locker. It plays offline.",
+      "Spin Masters is a table tennis game from SouMoster Games, built natively in Kotlin and now in Google Play Closed Testing. Serve with a tap, then swipe and release as the ball reaches your side: swipe up for topspin, down for backspin, and bend the swipe to curve the ball with sidespin. Learn the basics in a guided first lesson, then master contact, aim, depth, blocks and reading rotation in the 12-lesson Spin Academy. Play Quick Match against eight rivals across four venues, from Club Beginnings and the City Circuit to the Coastal Invitational and the Masters Finals, with three difficulty settings and Arcade or Standard scoring. The Career Tour has 24 events across four chapters, each with rival matches, skill tests and a cup, and 12 Challenges test comebacks, placement and endurance. Earn Club Coins and XP, choose your athlete and customise your table in the Locker. It plays offline.",
     genre: "Sports",
     category: "Sports",
-    version: "0.5.4",
-    status: "in-development",
-    playStoreUrl: "",
+    version: "0.5.9",
+    status: "closed-testing",
+    playStoreUrl: SPIN_MASTERS_PLAY_STORE_URL,
     youtubeUrl: "https://www.youtube.com/@SouMosterGames",
     icon: "/images/spin-masters/icon.png",
     banner: "/images/spin-masters/banner.webp",
     screenshotOrientation: "landscape",
     screenshots: [],
     features: [
+      "Now in Google Play Closed Testing: join the tester Google Group, then opt in and install",
       "SouMoster Games' first sports game: offline table tennis in landscape",
       "Swipe controls: up for topspin, down for backspin, bend the swipe for sidespin",
       "Quick Match against eight rivals, each with their own style and tactics",
@@ -926,6 +929,7 @@ const appList: App[] = [
       "Spin Academy: 12 lessons from first contact to point construction",
       "Career Tour: 24 events across four chapters, with Bronze, Silver and Gold medals",
       "12 Challenges: comebacks, placement drills and endurance rallies",
+      "Rally Rush: chain as many returns as you can in a single run",
       "Three difficulty settings, Arcade or Standard scoring and optional beginner assistance",
       "Choose your athlete, earn Club Coins and XP, and customise your table in the Locker",
     ],
@@ -939,6 +943,16 @@ const appList: App[] = [
     ],
     versionHistory: [
       {
+        version: "0.5.9",
+        date: "2026-12-17",
+        changes: [
+          "Closed Testing build on Google Play: Quick Match, Career Tour, Spin Academy, Challenges and Rally Rush",
+          "The screen stays awake during active matches and drills",
+          "Improved free-hand movement and visible serve tosses for both athletes and all eight rivals",
+          "A clearer topspin swing and backhand paddle contact in player animations",
+        ],
+      },
+      {
         version: "0.5.4",
         date: "2026-12-08",
         changes: [
@@ -948,12 +962,12 @@ const appList: App[] = [
         ],
       },
     ],
-    knownIssues: ["Development build: not yet on Google Play"],
+    knownIssues: [],
     faq: [
       {
-        question: "When will Spin Masters be available?",
+        question: "How do I play Spin Masters right now?",
         answer:
-          "Spin Masters is in development and has no release date yet. Sign up on our Beta page to hear first when testing opens.",
+          "Spin Masters is in Google Play Closed Testing. Join our tester Google Group with the Google account on your Android phone, then opt in from the Play listing and install Spin Masters from Google Play. There is no public release date yet.",
       },
       {
         question: "How do I control my shots?",

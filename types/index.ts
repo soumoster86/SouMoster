@@ -20,6 +20,8 @@ export interface App {
   gameplayPoster?: string;
   youtubeUrl?: string;
   googleGroupUrl?: string;
+  /** With status "launching": production access is applied for but not yet approved. */
+  productionReview?: boolean;
   features: string[];
   howToPlay: string[];
   versionHistory: VersionEntry[];
