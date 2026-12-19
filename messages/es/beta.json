@@ -2,7 +2,7 @@
   "header": {
     "badge": "Programa de pruebas de Google Play",
     "title": "Únete a la <highlight>beta cerrada</highlight>",
-    "lead": "Spin Masters, nuestro juego de tenis de mesa, ya está en la prueba cerrada de Google Play. Únete al grupo de Google de testers para jugarlo hoy. Lantern Depths terminó sus pruebas y espera la aprobación de producción de Google Play.",
+    "lead": "Spin Masters, nuestro juego de tenis de mesa, ya está en la prueba cerrada de Google Play. Únete al grupo de Google de testers para jugarlo hoy. Lantern Depths ya está disponible en Google Play.",
     "watchTrailers": "Mira los tráileres en YouTube {handle}",
     "joinGroup": "Únete al grupo de Google de testers",
     "joinGroupNote": "Únete con la cuenta de Google de tu teléfono Android, luego inscríbete en Google Play e instala. Regístrate también abajo para recibir novedades."
@@ -91,11 +91,11 @@
     },
     "android": {
       "q": "¿Qué versión de Android necesito?",
-      "a": "Arena Legends y Road Hopper son compatibles con Android 7.0 (API 24) y posteriores. Nitro Racer, Time Hopper, Bank Hopper y Spin Masters son compatibles con Android 8.0 (API 26) y posteriores. Lantern Depths espera la aprobación de producción de Google Play."
+      "a": "Arena Legends, Road Hopper y Lantern Depths son compatibles con Android 7.0 (API 24) y posteriores. Nitro Racer, Time Hopper, Bank Hopper y Spin Masters son compatibles con Android 8.0 (API 26) y posteriores."
     },
     "isOpen": {
       "q": "¿Hay alguna prueba cerrada abierta ahora?",
-      "a": "Sí. Spin Masters está en la prueba cerrada de Google Play: únete a nuestro grupo de Google de testers con tu cuenta de Play, inscríbete en Google Play e instálalo. Lantern Depths terminó sus pruebas y espera la aprobación de producción de Google Play."
+      "a": "Sí. Spin Masters está en la prueba cerrada de Google Play: únete a nuestro grupo de Google de testers con tu cuenta de Play, inscríbete en Google Play e instálalo. Lantern Depths ya está disponible en Google Play."
     },
     "trailers": {
       "q": "¿Dónde puedo ver gameplay y tráileres?",

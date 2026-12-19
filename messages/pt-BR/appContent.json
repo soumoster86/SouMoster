@@ -489,8 +489,8 @@
   },
   "lantern-depths": {
     "tagline": "Uma luz contra as profundezas.",
-    "description": "Um roguelite por turnos em que o óleo da sua lanterna é sua vida, sua luz e sua energia. Teste fechado concluído e acesso à produção solicitado no Google Play.",
-    "longDescription": "Lantern Depths é um roguelite por turnos da SouMoster Games, desenvolvido com Godot. Concluiu o teste fechado do Google Play e solicitamos o acesso à produção. O óleo da sua lanterna é ao mesmo tempo sua vida, sua luz e sua energia: cada golpe recebido enfraquece a chama, e quanto mais fraco você fica, menos enxerga. Desça o Poço oco passo a passo. Nada se move até você agir, então cada passo é uma decisão. Use Lampejo para atordoar inimigos sensíveis à luz e enxergar mais longe, feche a lanterna para se esgueirar, queime barris, acenda fogueiras e leia o próximo movimento de cada inimigo antes de agir. Escolha uma relíquia a cada descida, compre do Mercador, abra baús e proteja seu óleo com o Vidro da lanterna. Enfrente ratos, sanguessugas, mariposas, carregadores afogados, arqueiros do porão, espreitadores e esporinhos na Cisterna inundada, até o Sineiro afogado. Cada morte alimenta o Acampamento do poço, onde as brasas compram novos pavios, desbloqueiam o Guardião e enchem o Arquivo com criaturas, páginas e recordes. Partidas curtas, ideais para o trajeto, jogadas com um só polegar na vertical.",
+    "description": "Um roguelite por turnos em que o óleo da sua lanterna é sua vida, sua luz e sua energia. Já disponível no Google Play.",
+    "longDescription": "Lantern Depths é um roguelite por turnos da SouMoster Games, desenvolvido com Godot e já disponível no Google Play. O óleo da sua lanterna é ao mesmo tempo sua vida, sua luz e sua energia: cada golpe recebido enfraquece a chama, e quanto mais fraco você fica, menos enxerga. Desça o Poço oco passo a passo. Nada se move até você agir, então cada passo é uma decisão. Use Lampejo para atordoar inimigos sensíveis à luz e enxergar mais longe, feche a lanterna para se esgueirar, queime barris, acenda fogueiras e leia o próximo movimento de cada inimigo antes de agir. Escolha uma relíquia a cada descida, compre do Mercador, abra baús e proteja seu óleo com o Vidro da lanterna. Enfrente ratos, sanguessugas, mariposas, carregadores afogados, arqueiros do porão, espreitadores e esporinhos na Cisterna inundada, até o Sineiro afogado. Cada morte alimenta o Acampamento do poço, onde as brasas compram novos pavios, desbloqueiam o Guardião e enchem o Arquivo com criaturas, páginas e recordes. Partidas curtas, ideais para o trajeto, jogadas com um só polegar na vertical.",
     "features": [
       "O primeiro roguelite da SouMoster Games: por turnos, partidas curtas e jogo com uma mão na vertical",
       "Um recurso, três funções: o óleo é sua vida, o raio da sua luz e a energia das suas habilidades",
@@ -516,8 +516,8 @@
     "knownIssues": [],
     "faq": [
       {
-        "question": "Quando Lantern Depths estará disponível?",
-        "answer": "Solicitamos o acesso à produção do Google Play após o teste fechado. Assim que o Google aprovar, Lantern Depths estará disponível no Google Play. Ainda não há data exata: cadastre-se na nossa página Beta para ser avisado quando sair."
+        "question": "Onde posso baixar Lantern Depths?",
+        "answer": "Lantern Depths está disponível no Google Play. Toque em Baixar nesta página ou procure «Lantern Depths» na Play Store."
       },
       {
         "question": "Que tipo de jogo é?",
@@ -533,6 +533,9 @@
       }
     ],
     "versionHistory": {
+      "1.0.0": [
+        "Lançamento no Google Play após o teste fechado"
+      ],
       "0.5.2": [
         "Versão de teste fechado no Google Play",
         "Salve uma descida e continue depois"

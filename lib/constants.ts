@@ -7,7 +7,7 @@ export const SITE_TAGLINE =
   "Building fun, addictive and high-quality Android games.";
 export const SITE_URL = "https://sou-moster.vercel.app";
 export const SITE_DESCRIPTION =
-  "SouMoster Games is an independent Android game studio. Download Road Hopper, Bank Hopper, Time Hopper, Arena Legends, our first action game, and Nitro Racer, our first racing game, free on Google Play. Spin Masters is in Closed Testing and Lantern Depths is awaiting production approval. Watch trailers on YouTube @SouMosterGames.";
+  "SouMoster Games is an independent Android game studio. Download Road Hopper, Bank Hopper, Time Hopper, Arena Legends, our first action game, Nitro Racer, our first racing game, and Lantern Depths, our first roguelite, on Google Play. Spin Masters is in Closed Testing. Watch trailers on YouTube @SouMosterGames.";
 export const PLAY_STORE_APP_URL =
   "https://play.google.com/store/apps/details?id=com.roadohopper.game";
 export const BANK_HOPPER_PLAY_STORE_URL =

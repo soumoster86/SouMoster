@@ -489,8 +489,8 @@
   },
   "lantern-depths": {
     "tagline": "Une lumière contre les profondeurs.",
-    "description": "Un roguelite au tour par tour où l'huile de votre lanterne est à la fois votre vie, votre lumière et votre énergie. Test fermé terminé, accès à la production demandé sur Google Play.",
-    "longDescription": "Lantern Depths est un roguelite au tour par tour de SouMoster Games, développé avec Godot. Il a terminé son test fermé sur Google Play, et nous avons demandé l'accès à la production. L'huile de votre lanterne est à la fois votre vie, votre lumière et votre énergie : chaque coup reçu affaiblit la flamme, et plus vous êtes faible, moins vous voyez. Descendez le Puits creux pas à pas. Rien ne bouge tant que vous n'agissez pas : chaque pas est une décision. Utilisez Flamboiement pour étourdir les ennemis sensibles à la lumière et voir plus loin, fermez votre lanterne pour vous faufiler, faites brûler des tonneaux, allumez des feux et lisez le prochain coup de chaque ennemi avant d'agir. Choisissez une relique à chaque descente, achetez au Marchand, ouvrez des coffres et protégez votre huile avec le Verre de lanterne. Affrontez rats, sangsues, phalènes, haleurs noyés, archers des cales, rôdeurs de l'ombre et sporelins dans la Citerne inondée, jusqu'au Sonneur noyé. Chaque mort alimente le Camp du puits, où les braises achètent de nouvelles mèches, débloquent le Gardien et remplissent les Archives de créatures, de pages et de records. Des parties courtes, parfaites pour un trajet, jouables d'un seul pouce en mode portrait.",
+    "description": "Un roguelite au tour par tour où l'huile de votre lanterne est à la fois votre vie, votre lumière et votre énergie. Désormais disponible sur Google Play.",
+    "longDescription": "Lantern Depths est un roguelite au tour par tour de SouMoster Games, développé avec Godot et désormais disponible sur Google Play. L'huile de votre lanterne est à la fois votre vie, votre lumière et votre énergie : chaque coup reçu affaiblit la flamme, et plus vous êtes faible, moins vous voyez. Descendez le Puits creux pas à pas. Rien ne bouge tant que vous n'agissez pas : chaque pas est une décision. Utilisez Flamboiement pour étourdir les ennemis sensibles à la lumière et voir plus loin, fermez votre lanterne pour vous faufiler, faites brûler des tonneaux, allumez des feux et lisez le prochain coup de chaque ennemi avant d'agir. Choisissez une relique à chaque descente, achetez au Marchand, ouvrez des coffres et protégez votre huile avec le Verre de lanterne. Affrontez rats, sangsues, phalènes, haleurs noyés, archers des cales, rôdeurs de l'ombre et sporelins dans la Citerne inondée, jusqu'au Sonneur noyé. Chaque mort alimente le Camp du puits, où les braises achètent de nouvelles mèches, débloquent le Gardien et remplissent les Archives de créatures, de pages et de records. Des parties courtes, parfaites pour un trajet, jouables d'un seul pouce en mode portrait.",
     "features": [
       "Le premier roguelite de SouMoster Games : au tour par tour, parties courtes, jeu à une main en mode portrait",
       "Une ressource, trois rôles : l'huile est votre vie, votre rayon de lumière et l'énergie de vos capacités",
@@ -516,8 +516,8 @@
     "knownIssues": [],
     "faq": [
       {
-        "question": "Quand Lantern Depths sera-t-il disponible ?",
-        "answer": "Nous avons demandé l'accès à la production sur Google Play à l'issue du test fermé. Dès que Google l'aura approuvé, Lantern Depths sera disponible sur Google Play. Pas de date précise pour l'instant : inscrivez-vous sur notre page Bêta pour être prévenu dès sa sortie."
+        "question": "Où télécharger Lantern Depths ?",
+        "answer": "Lantern Depths est disponible sur Google Play. Appuyez sur Télécharger sur cette page ou cherchez « Lantern Depths » dans le Play Store."
       },
       {
         "question": "Quel type de jeu est-ce ?",
@@ -533,6 +533,9 @@
       }
     ],
     "versionHistory": {
+      "1.0.0": [
+        "Lancement sur Google Play après le test fermé"
+      ],
       "0.5.2": [
         "Version de test fermé sur Google Play",
         "Sauvegardez une descente et reprenez-la plus tard"

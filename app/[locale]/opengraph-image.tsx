@@ -171,7 +171,7 @@ export default async function Image() {
           }}
         >
           <div style={{ width: 10, height: 10, borderRadius: 5, backgroundColor: "#22C55E" }} />
-          <span>5 Games Live on Google Play</span>
+          <span>6 Games Live on Google Play</span>
         </div>
 
         <div
@@ -189,7 +189,7 @@ export default async function Image() {
           }}
         >
           <div style={{ width: 10, height: 10, borderRadius: 5, backgroundColor: "#FFB703" }} />
-          <span>Nitro Racer Now Live</span>
+          <span>Lantern Depths Now Live</span>
         </div>
 
         <div

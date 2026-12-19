@@ -2,7 +2,7 @@
   "header": {
     "badge": "Google Play 测试计划",
     "title": "加入<highlight>封闭测试</highlight>",
-    "lead": "我们的乒乓球游戏 Spin Masters 现已进入 Google Play 封闭测试。加入测试者 Google 群组，今天就能开玩。Lantern Depths 已完成测试，正在等待 Google Play 的正式版审批。",
+    "lead": "我们的乒乓球游戏 Spin Masters 现已进入 Google Play 封闭测试。加入测试者 Google 群组，今天就能开玩。Lantern Depths 现已在 Google Play 上线。",
     "watchTrailers": "在 YouTube {handle} 观看预告片",
     "joinGroup": "加入测试者 Google 群组",
     "joinGroupNote": "使用您 Android 手机上的 Google 账号加入，然后在 Google Play 选择加入并安装。也请在下方报名，以便我们随时通知您。"
@@ -91,11 +91,11 @@
     },
     "android": {
       "q": "需要什么版本的 Android？",
-      "a": "Arena Legends 和 Road Hopper 支持 Android 7.0（API 24）及更高版本。Nitro Racer、Time Hopper、Bank Hopper 和 Spin Masters 支持 Android 8.0（API 26）及更高版本。Lantern Depths 正在等待 Google Play 的正式版审批。"
+      "a": "Arena Legends、Road Hopper 和 Lantern Depths 支持 Android 7.0（API 24）及更高版本。Nitro Racer、Time Hopper、Bank Hopper 和 Spin Masters 支持 Android 8.0（API 26）及更高版本。"
     },
     "isOpen": {
       "q": "现在有开放的封闭测试吗？",
-      "a": "有。Spin Masters 正在 Google Play 封闭测试中：用你的 Play 账号加入我们的测试者 Google 群组，在 Google Play 上选择加入并安装。Lantern Depths 已完成测试，正在等待 Google Play 的正式版审批。"
+      "a": "有。Spin Masters 正在 Google Play 封闭测试中：用你的 Play 账号加入我们的测试者 Google 群组，在 Google Play 上选择加入并安装。Lantern Depths 现已在 Google Play 上线。"
     },
     "trailers": {
       "q": "在哪里可以观看游戏实况和预告片？",

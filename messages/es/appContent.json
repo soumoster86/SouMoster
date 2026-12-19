@@ -489,8 +489,8 @@
   },
   "lantern-depths": {
     "tagline": "Una luz contra las profundidades.",
-    "description": "Un roguelite por turnos donde el aceite de tu farol es tu vida, tu luz y tu energía. Prueba cerrada completada y acceso a producción solicitado en Google Play.",
-    "longDescription": "Lantern Depths es un roguelite por turnos de SouMoster Games, desarrollado con Godot. Terminó la prueba cerrada de Google Play y hemos solicitado el acceso a producción. El aceite de tu farol es a la vez tu vida, tu luz y tu energía: cada golpe que recibes atenúa la llama, y cuanto más débil estás, menos ves. Desciende al Pozo hueco paso a paso. Nada se mueve hasta que actúas, así que cada paso es una decisión. Usa Destello para aturdir a los enemigos sensibles a la luz y ver más lejos, cierra tu farol para moverte a escondidas, quema barriles, aviva fuegos y lee el próximo movimiento de cada enemigo antes de comprometerte. Elige una reliquia en cada descenso, compra al Mercader, abre cofres y protege tu aceite con el Cristal del farol. Enfréntate a ratas, sanguijuelas, polillas, arrastradores ahogados, arqueros de sentina, acechadores y esporitas en la Cisterna inundada, hasta el Campanero ahogado. Cada muerte alimenta el Campamento del pozo, donde las ascuas compran nuevas mechas, desbloquean al Guardián y llenan el Archivo de criaturas, páginas y récords. Partidas cortas para un trayecto, jugables con un solo pulgar en vertical.",
+    "description": "Un roguelite por turnos donde el aceite de tu farol es tu vida, tu luz y tu energía. Ya disponible en Google Play.",
+    "longDescription": "Lantern Depths es un roguelite por turnos de SouMoster Games, desarrollado con Godot y ya disponible en Google Play. El aceite de tu farol es a la vez tu vida, tu luz y tu energía: cada golpe que recibes atenúa la llama, y cuanto más débil estás, menos ves. Desciende al Pozo hueco paso a paso. Nada se mueve hasta que actúas, así que cada paso es una decisión. Usa Destello para aturdir a los enemigos sensibles a la luz y ver más lejos, cierra tu farol para moverte a escondidas, quema barriles, aviva fuegos y lee el próximo movimiento de cada enemigo antes de comprometerte. Elige una reliquia en cada descenso, compra al Mercader, abre cofres y protege tu aceite con el Cristal del farol. Enfréntate a ratas, sanguijuelas, polillas, arrastradores ahogados, arqueros de sentina, acechadores y esporitas en la Cisterna inundada, hasta el Campanero ahogado. Cada muerte alimenta el Campamento del pozo, donde las ascuas compran nuevas mechas, desbloquean al Guardián y llenan el Archivo de criaturas, páginas y récords. Partidas cortas para un trayecto, jugables con un solo pulgar en vertical.",
     "features": [
       "El primer roguelite de SouMoster Games: por turnos, partidas cortas y juego con una mano en vertical",
       "Un recurso, tres funciones: el aceite es tu vida, el radio de tu luz y la energía de tus habilidades",
@@ -516,8 +516,8 @@
     "knownIssues": [],
     "faq": [
       {
-        "question": "¿Cuándo estará disponible Lantern Depths?",
-        "answer": "Hemos solicitado el acceso a producción de Google Play tras la prueba cerrada. En cuanto Google lo apruebe, Lantern Depths estará disponible en Google Play. Aún no hay fecha exacta: regístrate en nuestra página Beta para enterarte cuando salga."
+        "question": "¿Dónde puedo descargar Lantern Depths?",
+        "answer": "Lantern Depths está disponible en Google Play. Pulsa Descargar en esta página o busca «Lantern Depths» en Play Store."
       },
       {
         "question": "¿Qué tipo de juego es?",
@@ -533,6 +533,9 @@
       }
     ],
     "versionHistory": {
+      "1.0.0": [
+        "Lanzamiento en Google Play tras la prueba cerrada"
+      ],
       "0.5.2": [
         "Versión de prueba cerrada en Google Play",
         "Guarda un descenso y continúalo más tarde"

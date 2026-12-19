@@ -2,7 +2,7 @@
   "header": {
     "badge": "Programme de test Google Play",
     "title": "Rejoignez la <highlight>bêta fermée</highlight>",
-    "lead": "Spin Masters, notre jeu de tennis de table, est désormais en test fermé sur Google Play. Rejoignez le groupe Google des testeurs pour y jouer dès aujourd'hui. Lantern Depths a terminé ses tests et attend l'approbation de production de Google Play.",
+    "lead": "Spin Masters, notre jeu de tennis de table, est désormais en test fermé sur Google Play. Rejoignez le groupe Google des testeurs pour y jouer dès aujourd'hui. Lantern Depths est désormais disponible sur Google Play.",
     "watchTrailers": "Voir les bandes-annonces sur YouTube {handle}",
     "joinGroup": "Rejoindre le groupe Google des testeurs",
     "joinGroupNote": "Rejoignez-le avec le compte Google de votre téléphone Android, puis inscrivez-vous sur Google Play et installez le jeu. Inscrivez-vous aussi ci-dessous pour recevoir nos nouvelles."
@@ -91,11 +91,11 @@
     },
     "android": {
       "q": "Quelle version d’Android faut-il ?",
-      "a": "Arena Legends et Road Hopper prennent en charge Android 7.0 (API 24) et versions ultérieures. Nitro Racer, Time Hopper, Bank Hopper et Spin Masters prennent en charge Android 8.0 (API 26) et versions ultérieures. Lantern Depths attend l'approbation de production de Google Play."
+      "a": "Arena Legends, Road Hopper et Lantern Depths prennent en charge Android 7.0 (API 24) et versions ultérieures. Nitro Racer, Time Hopper, Bank Hopper et Spin Masters prennent en charge Android 8.0 (API 26) et versions ultérieures."
     },
     "isOpen": {
       "q": "Un test fermé est-il ouvert en ce moment ?",
-      "a": "Oui. Spin Masters est en test fermé sur Google Play : rejoignez notre groupe Google des testeurs avec votre compte Play, inscrivez-vous sur Google Play et installez le jeu. Lantern Depths a terminé ses tests et attend l'approbation de production de Google Play."
+      "a": "Oui. Spin Masters est en test fermé sur Google Play : rejoignez notre groupe Google des testeurs avec votre compte Play, inscrivez-vous sur Google Play et installez le jeu. Lantern Depths est désormais disponible sur Google Play."
     },
     "trailers": {
       "q": "Où voir le gameplay et les bandes-annonces ?",

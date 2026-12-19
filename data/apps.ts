@@ -813,14 +813,13 @@ const appList: App[] = [
     name: "Lantern Depths",
     tagline: "A light against the deep.",
     description:
-      "A turn-based roguelite where your lantern's oil is your health, your light and your spell fuel. Closed Testing is complete, and we've applied for Google Play production access.",
+      "A turn-based roguelite where your lantern's oil is your health, your light and your spell fuel. Now live on Google Play.",
     longDescription:
-      "Lantern Depths is a turn-based roguelite from SouMoster Games, built with Godot. It has finished Google Play Closed Testing, and we've applied for production access. Your lantern's oil is your health, your light and your spell fuel, all at once: every hit you take dims the flame, so the weaker you get, the less you can see. Descend the Hollow Well one careful step at a time. Nothing moves until you act, so every step is a decision. Flare to stun light-sensitive foes and reveal more, Shut your lantern to sneak, Burn barrels and Kindle fires, and read each enemy's next move before you commit. Pick a relic for every descent, buy from the Merchant, open chests and protect your oil with Lantern Glass. Face rats, leeches, lamp moths, drowned haulers, bilge archers, gloomers and sporelings in the flooded Cistern, ending with the Drowned Bellringer. Death feeds Wellhead Camp, where embers buy new Wicks, unlock the Warden and fill the Archive with creatures, pages and records. Short runs fit a commute, and everything plays with one thumb in portrait.",
+      "Lantern Depths is a turn-based roguelite from SouMoster Games, built with Godot and now live on Google Play. Your lantern's oil is your health, your light and your spell fuel, all at once: every hit you take dims the flame, so the weaker you get, the less you can see. Descend the Hollow Well one careful step at a time. Nothing moves until you act, so every step is a decision. Flare to stun light-sensitive foes and reveal more, Shut your lantern to sneak, Burn barrels and Kindle fires, and read each enemy's next move before you commit. Pick a relic for every descent, buy from the Merchant, open chests and protect your oil with Lantern Glass. Face rats, leeches, lamp moths, drowned haulers, bilge archers, gloomers and sporelings in the flooded Cistern, ending with the Drowned Bellringer. Death feeds Wellhead Camp, where embers buy new Wicks, unlock the Warden and fill the Archive with creatures, pages and records. Short runs fit a commute, and everything plays with one thumb in portrait.",
     genre: "Strategy",
     category: "Strategy",
-    version: "0.5.2",
-    status: "launching",
-    productionReview: true,
+    version: "1.0.0",
+    status: "live",
     playStoreUrl: LANTERN_DEPTHS_PLAY_STORE_URL,
     youtubeUrl: "https://www.youtube.com/@SouMosterGames",
     icon: "/images/lantern-depths/icon.png",
@@ -859,6 +858,11 @@ const appList: App[] = [
     ],
     versionHistory: [
       {
+        version: "1.0.0",
+        date: "2026-12-18",
+        changes: ["Launch on Google Play after Closed Testing"],
+      },
+      {
         version: "0.5.2",
         date: "2026-12-08",
         changes: [
@@ -879,9 +883,9 @@ const appList: App[] = [
     knownIssues: [],
     faq: [
       {
-        question: "When will Lantern Depths be available?",
+        question: "Where can I download Lantern Depths?",
         answer:
-          "We've applied for Google Play production access after Closed Testing. Once Google approves it, Lantern Depths goes live on Google Play. There is no exact date yet, so sign up on our Beta page to hear the moment it's out.",
+          "Lantern Depths is live on Google Play. Tap Download on this page or search 'Lantern Depths' in the Play Store.",
       },
       {
         question: "What kind of game is it?",
@@ -900,7 +904,7 @@ const appList: App[] = [
       },
     ],
     featured: false,
-    releaseDate: "2026-11-11",
+    releaseDate: "2026-12-18",
   },
   {
     slug: "spin-masters",
